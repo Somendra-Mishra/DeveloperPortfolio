@@ -1,1 +1,180 @@
 filename,source_pdf,page,image_index,sha256,capstone_section,description
+lab1_q1.4_p1_img01.png,Lab1_Q1.4.pdf,1,1,c181586e5fe3d1f8f797cbe0f1c2e7313949290cce96275c138b76606d47ad7e,Linux,"Screenshot from Lab1 Q1.4, page 1"
+lab1_q1.4_p1_img02.png,Lab1_Q1.4.pdf,1,2,9d079745c3a6375d28159089477bd7781ae443d77bc49ec30ecd2a18029eab6e,Linux,"Screenshot from Lab1 Q1.4, page 1"
+lab1_q1.4_p2_img01.png,Lab1_Q1.4.pdf,2,1,6cce82a77717d57c917f4cb647b5a9a897655e369cdd9ab7d5f30f1af524f3dc,Linux,"Screenshot from Lab1 Q1.4, page 2"
+lab1_q1.4_p3_img01.png,Lab1_Q1.4.pdf,3,1,8741e8de211d210bdc6af6125bc90ee8812590b7e5162d73e5d49d564d2bafc0,Linux,"Screenshot from Lab1 Q1.4, page 3"
+lab1_q1.4_p4_img01.png,Lab1_Q1.4.pdf,4,1,f79a2770e64ea5f9b57e0d06013d0ab6bc40e76f54550aac6256b5de1e805797,Linux,"Screenshot from Lab1 Q1.4, page 4"
+lab1_q1.4_p5_img01.png,Lab1_Q1.4.pdf,5,1,427b51fff9c97ec70d65f4497c2a49b36aac6c86c09c74cfa86b775f4932b823,Linux,"Screenshot from Lab1 Q1.4, page 5"
+lab1_q1.4_p6_img01.png,Lab1_Q1.4.pdf,6,1,89d3c42de6c2e1a2c64ae6c2403580668e167ca125d79d1bee7d9ce08da82149,Linux,"Screenshot from Lab1 Q1.4, page 6"
+lab1_q1.4_p7_img01.png,Lab1_Q1.4.pdf,7,1,8a1a9c449f4355b65e63b863791024fcad2061aaba42233a82967d25757c1c18,Linux,"Screenshot from Lab1 Q1.4, page 7"
+lab1_q1.4_p8_img01.png,Lab1_Q1.4.pdf,8,1,e5d2842db56b8177d4f95e097a46768a11399723beaafa61a67d132fb5835b3a,Linux,"Screenshot from Lab1 Q1.4, page 8"
+lab1_q1.4_p8_img02.png,Lab1_Q1.4.pdf,8,2,4bd26c3bc4798916ea42bc7cf51f1e301a41afc313b80b720724ac96f68e984b,Linux,"Screenshot from Lab1 Q1.4, page 8"
+lab1_q1.4_p10_img01.png,Lab1_Q1.4.pdf,10,1,ff2d5329f859ce6b9cef0ca451322e78b97a24e9197ee6fec5f227ab49f844ea,Linux,"Screenshot from Lab1 Q1.4, page 10"
+lab1_q1.4_p11_img01.png,Lab1_Q1.4.pdf,11,1,fbf6b9d74ff8dc52f8a93d0213f3cb95472471cb44b6c4652f9284774a09da0b,Linux,"Screenshot from Lab1 Q1.4, page 11"
+lab2_q2.1_p1_img01.png,Lab2_Q2.1.pdf,1,1,ab8053f9ee92a6748d1e907b34e4419c3c95c954e6e1be557e1a451df63410ff,ShellScripts,"Screenshot from Lab2 Q2.1, page 1"
+lab2_q2.1_p2_img01.png,Lab2_Q2.1.pdf,2,1,ca701dd66299761a9155a315267f219cf10bed0bc6cdbbc5af0dd5bfe0e85819,ShellScripts,"Screenshot from Lab2 Q2.1, page 2"
+lab2_q2.1_p3_img01.png,Lab2_Q2.1.pdf,3,1,d67a1b5974b81b813d8579f1227b0fc202b1c6bb8a1289bf5575388b9eb1949f,ShellScripts,"Screenshot from Lab2 Q2.1, page 3"
+lab2_q2.1_p4_img01.png,Lab2_Q2.1.pdf,4,1,dcb094786e19f37f2c4ad719d709e9d66ff2c399721ccd78288858806fe3e23b,ShellScripts,"Screenshot from Lab2 Q2.1, page 4"
+lab2_q2.1_p5_img01.png,Lab2_Q2.1.pdf,5,1,58004797da92a91c7766917d4a603d990a7258f0ce9eb2dc7e7d098388bcd058,ShellScripts,"Screenshot from Lab2 Q2.1, page 5"
+lab2_q2.2_p1_img01.png,Lab2_Q2.2.pdf,1,1,420435cd6024ca77d3f453e112cfca17f259c250ec7a5d40d9865e1c82aa3ba6,ShellScripts,"Screenshot from Lab2 Q2.2, page 1"
+lab2_q2.2_p1_img02.png,Lab2_Q2.2.pdf,1,2,5ed39fb1f72c2bc7ac18855898fccd03e78cd2f1f2da75c6006a04a411401d71,ShellScripts,"Screenshot from Lab2 Q2.2, page 1"
+lab2_q2.2_p1_img03.png,Lab2_Q2.2.pdf,1,3,e8a72ef951812eaeefe6a3714794e499cda499976082b41eda83b5d93a8b7cd4,ShellScripts,"Screenshot from Lab2 Q2.2, page 1"
+lab2_q2.2_p1_img04.png,Lab2_Q2.2.pdf,1,4,5c30a03532e47c1fdb8641c94de65818817211709b61e9eefaa2551e253338d4,ShellScripts,"Screenshot from Lab2 Q2.2, page 1"
+lab2_q2.2_p1_img05.png,Lab2_Q2.2.pdf,1,5,ea0e101807e501c9921b2a0c87fdad5cfee73b54aaea84c2bab1d13555121058,ShellScripts,"Screenshot from Lab2 Q2.2, page 1"
+lab2_q2.2_p1_img01.png,Lab2_Q2.2.pdf,2,1,420435cd6024ca77d3f453e112cfca17f259c250ec7a5d40d9865e1c82aa3ba6,ShellScripts,Duplicate of lab2_q2.2_p1_img01.png
+lab2_q2.2_p1_img02.png,Lab2_Q2.2.pdf,2,2,5ed39fb1f72c2bc7ac18855898fccd03e78cd2f1f2da75c6006a04a411401d71,ShellScripts,Duplicate of lab2_q2.2_p1_img02.png
+lab2_q2.2_p1_img03.png,Lab2_Q2.2.pdf,2,3,e8a72ef951812eaeefe6a3714794e499cda499976082b41eda83b5d93a8b7cd4,ShellScripts,Duplicate of lab2_q2.2_p1_img03.png
+lab2_q2.2_p1_img04.png,Lab2_Q2.2.pdf,2,4,5c30a03532e47c1fdb8641c94de65818817211709b61e9eefaa2551e253338d4,ShellScripts,Duplicate of lab2_q2.2_p1_img04.png
+lab2_q2.2_p1_img05.png,Lab2_Q2.2.pdf,2,5,ea0e101807e501c9921b2a0c87fdad5cfee73b54aaea84c2bab1d13555121058,ShellScripts,Duplicate of lab2_q2.2_p1_img05.png
+lab2_q2.2_p1_img01.png,Lab2_Q2.2.pdf,3,1,420435cd6024ca77d3f453e112cfca17f259c250ec7a5d40d9865e1c82aa3ba6,ShellScripts,Duplicate of lab2_q2.2_p1_img01.png
+lab2_q2.2_p1_img02.png,Lab2_Q2.2.pdf,3,2,5ed39fb1f72c2bc7ac18855898fccd03e78cd2f1f2da75c6006a04a411401d71,ShellScripts,Duplicate of lab2_q2.2_p1_img02.png
+lab2_q2.2_p1_img03.png,Lab2_Q2.2.pdf,3,3,e8a72ef951812eaeefe6a3714794e499cda499976082b41eda83b5d93a8b7cd4,ShellScripts,Duplicate of lab2_q2.2_p1_img03.png
+lab2_q2.2_p1_img04.png,Lab2_Q2.2.pdf,3,4,5c30a03532e47c1fdb8641c94de65818817211709b61e9eefaa2551e253338d4,ShellScripts,Duplicate of lab2_q2.2_p1_img04.png
+lab2_q2.2_p1_img05.png,Lab2_Q2.2.pdf,3,5,ea0e101807e501c9921b2a0c87fdad5cfee73b54aaea84c2bab1d13555121058,ShellScripts,Duplicate of lab2_q2.2_p1_img05.png
+lab2_q2.2_p1_img01.png,Lab2_Q2.2.pdf,4,1,420435cd6024ca77d3f453e112cfca17f259c250ec7a5d40d9865e1c82aa3ba6,ShellScripts,Duplicate of lab2_q2.2_p1_img01.png
+lab2_q2.2_p1_img02.png,Lab2_Q2.2.pdf,4,2,5ed39fb1f72c2bc7ac18855898fccd03e78cd2f1f2da75c6006a04a411401d71,ShellScripts,Duplicate of lab2_q2.2_p1_img02.png
+lab2_q2.2_p1_img03.png,Lab2_Q2.2.pdf,4,3,e8a72ef951812eaeefe6a3714794e499cda499976082b41eda83b5d93a8b7cd4,ShellScripts,Duplicate of lab2_q2.2_p1_img03.png
+lab2_q2.2_p1_img04.png,Lab2_Q2.2.pdf,4,4,5c30a03532e47c1fdb8641c94de65818817211709b61e9eefaa2551e253338d4,ShellScripts,Duplicate of lab2_q2.2_p1_img04.png
+lab2_q2.2_p1_img05.png,Lab2_Q2.2.pdf,4,5,ea0e101807e501c9921b2a0c87fdad5cfee73b54aaea84c2bab1d13555121058,ShellScripts,Duplicate of lab2_q2.2_p1_img05.png
+lab2_q2.2_p1_img01.png,Lab2_Q2.2.pdf,5,1,420435cd6024ca77d3f453e112cfca17f259c250ec7a5d40d9865e1c82aa3ba6,ShellScripts,Duplicate of lab2_q2.2_p1_img01.png
+lab2_q2.2_p1_img02.png,Lab2_Q2.2.pdf,5,2,5ed39fb1f72c2bc7ac18855898fccd03e78cd2f1f2da75c6006a04a411401d71,ShellScripts,Duplicate of lab2_q2.2_p1_img02.png
+lab2_q2.2_p1_img03.png,Lab2_Q2.2.pdf,5,3,e8a72ef951812eaeefe6a3714794e499cda499976082b41eda83b5d93a8b7cd4,ShellScripts,Duplicate of lab2_q2.2_p1_img03.png
+lab2_q2.2_p1_img04.png,Lab2_Q2.2.pdf,5,4,5c30a03532e47c1fdb8641c94de65818817211709b61e9eefaa2551e253338d4,ShellScripts,Duplicate of lab2_q2.2_p1_img04.png
+lab2_q2.2_p1_img05.png,Lab2_Q2.2.pdf,5,5,ea0e101807e501c9921b2a0c87fdad5cfee73b54aaea84c2bab1d13555121058,ShellScripts,Duplicate of lab2_q2.2_p1_img05.png
+lab2_q2.3_p1_img01.png,Lab2_Q2.3.pdf,1,1,5b866e56a4a6512c0b1f488848a265111af7b050d3c567aee533009b10bc4c16,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img02.jpeg,Lab2_Q2.3.pdf,1,2,0d7aaae52971df209144e454ef81fd07f55b091e7a4aacb38a3240718ccc931d,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img03.png,Lab2_Q2.3.pdf,1,3,3a7faea19cc22acfc3ad1edb50e22f3eeaff80cb41e2d72020af401c9590d243,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img04.png,Lab2_Q2.3.pdf,1,4,9179fc56845e754d7054239c2386714040697aa4d75c68219f023d25816da710,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img05.png,Lab2_Q2.3.pdf,1,5,d69d0ed93de1f89fc878f71fd6ed0a877b882f875f87da18945cbba3e1bb2871,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img06.png,Lab2_Q2.3.pdf,1,6,605ab31221fbdc8909a6bb6a7fa4cdc4500793cd2c6bb4380783322455ed46d4,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img07.png,Lab2_Q2.3.pdf,1,7,ce328177d7e4db56db4276594d1fa88b22e8e338400190d198b5f3672206c438,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img08.png,Lab2_Q2.3.pdf,1,8,ac245480f0c6a3dfed10b7f88d5940a6854a875423f62cef32c52e54d708162b,ShellScripts,"Screenshot from Lab2 Q2.3, page 1"
+lab2_q2.3_p1_img01.png,Lab2_Q2.3.pdf,2,1,5b866e56a4a6512c0b1f488848a265111af7b050d3c567aee533009b10bc4c16,ShellScripts,Duplicate of lab2_q2.3_p1_img01.png
+lab2_q2.3_p1_img02.jpeg,Lab2_Q2.3.pdf,2,2,0d7aaae52971df209144e454ef81fd07f55b091e7a4aacb38a3240718ccc931d,ShellScripts,Duplicate of lab2_q2.3_p1_img02.jpeg
+lab2_q2.3_p1_img03.png,Lab2_Q2.3.pdf,2,3,3a7faea19cc22acfc3ad1edb50e22f3eeaff80cb41e2d72020af401c9590d243,ShellScripts,Duplicate of lab2_q2.3_p1_img03.png
+lab2_q2.3_p1_img04.png,Lab2_Q2.3.pdf,2,4,9179fc56845e754d7054239c2386714040697aa4d75c68219f023d25816da710,ShellScripts,Duplicate of lab2_q2.3_p1_img04.png
+lab2_q2.3_p1_img05.png,Lab2_Q2.3.pdf,2,5,d69d0ed93de1f89fc878f71fd6ed0a877b882f875f87da18945cbba3e1bb2871,ShellScripts,Duplicate of lab2_q2.3_p1_img05.png
+lab2_q2.3_p1_img06.png,Lab2_Q2.3.pdf,2,6,605ab31221fbdc8909a6bb6a7fa4cdc4500793cd2c6bb4380783322455ed46d4,ShellScripts,Duplicate of lab2_q2.3_p1_img06.png
+lab2_q2.3_p1_img07.png,Lab2_Q2.3.pdf,2,7,ce328177d7e4db56db4276594d1fa88b22e8e338400190d198b5f3672206c438,ShellScripts,Duplicate of lab2_q2.3_p1_img07.png
+lab2_q2.3_p1_img08.png,Lab2_Q2.3.pdf,2,8,ac245480f0c6a3dfed10b7f88d5940a6854a875423f62cef32c52e54d708162b,ShellScripts,Duplicate of lab2_q2.3_p1_img08.png
+lab2_q2.3_p1_img01.png,Lab2_Q2.3.pdf,3,1,5b866e56a4a6512c0b1f488848a265111af7b050d3c567aee533009b10bc4c16,ShellScripts,Duplicate of lab2_q2.3_p1_img01.png
+lab2_q2.3_p1_img02.jpeg,Lab2_Q2.3.pdf,3,2,0d7aaae52971df209144e454ef81fd07f55b091e7a4aacb38a3240718ccc931d,ShellScripts,Duplicate of lab2_q2.3_p1_img02.jpeg
+lab2_q2.3_p1_img03.png,Lab2_Q2.3.pdf,3,3,3a7faea19cc22acfc3ad1edb50e22f3eeaff80cb41e2d72020af401c9590d243,ShellScripts,Duplicate of lab2_q2.3_p1_img03.png
+lab2_q2.3_p1_img04.png,Lab2_Q2.3.pdf,3,4,9179fc56845e754d7054239c2386714040697aa4d75c68219f023d25816da710,ShellScripts,Duplicate of lab2_q2.3_p1_img04.png
+lab2_q2.3_p1_img05.png,Lab2_Q2.3.pdf,3,5,d69d0ed93de1f89fc878f71fd6ed0a877b882f875f87da18945cbba3e1bb2871,ShellScripts,Duplicate of lab2_q2.3_p1_img05.png
+lab2_q2.3_p1_img06.png,Lab2_Q2.3.pdf,3,6,605ab31221fbdc8909a6bb6a7fa4cdc4500793cd2c6bb4380783322455ed46d4,ShellScripts,Duplicate of lab2_q2.3_p1_img06.png
+lab2_q2.3_p1_img07.png,Lab2_Q2.3.pdf,3,7,ce328177d7e4db56db4276594d1fa88b22e8e338400190d198b5f3672206c438,ShellScripts,Duplicate of lab2_q2.3_p1_img07.png
+lab2_q2.3_p1_img08.png,Lab2_Q2.3.pdf,3,8,ac245480f0c6a3dfed10b7f88d5940a6854a875423f62cef32c52e54d708162b,ShellScripts,Duplicate of lab2_q2.3_p1_img08.png
+lab2_q2.3_p1_img01.png,Lab2_Q2.3.pdf,4,1,5b866e56a4a6512c0b1f488848a265111af7b050d3c567aee533009b10bc4c16,ShellScripts,Duplicate of lab2_q2.3_p1_img01.png
+lab2_q2.3_p1_img02.jpeg,Lab2_Q2.3.pdf,4,2,0d7aaae52971df209144e454ef81fd07f55b091e7a4aacb38a3240718ccc931d,ShellScripts,Duplicate of lab2_q2.3_p1_img02.jpeg
+lab2_q2.3_p1_img03.png,Lab2_Q2.3.pdf,4,3,3a7faea19cc22acfc3ad1edb50e22f3eeaff80cb41e2d72020af401c9590d243,ShellScripts,Duplicate of lab2_q2.3_p1_img03.png
+lab2_q2.3_p1_img04.png,Lab2_Q2.3.pdf,4,4,9179fc56845e754d7054239c2386714040697aa4d75c68219f023d25816da710,ShellScripts,Duplicate of lab2_q2.3_p1_img04.png
+lab2_q2.3_p1_img05.png,Lab2_Q2.3.pdf,4,5,d69d0ed93de1f89fc878f71fd6ed0a877b882f875f87da18945cbba3e1bb2871,ShellScripts,Duplicate of lab2_q2.3_p1_img05.png
+lab2_q2.3_p1_img06.png,Lab2_Q2.3.pdf,4,6,605ab31221fbdc8909a6bb6a7fa4cdc4500793cd2c6bb4380783322455ed46d4,ShellScripts,Duplicate of lab2_q2.3_p1_img06.png
+lab2_q2.3_p1_img07.png,Lab2_Q2.3.pdf,4,7,ce328177d7e4db56db4276594d1fa88b22e8e338400190d198b5f3672206c438,ShellScripts,Duplicate of lab2_q2.3_p1_img07.png
+lab2_q2.3_p1_img08.png,Lab2_Q2.3.pdf,4,8,ac245480f0c6a3dfed10b7f88d5940a6854a875423f62cef32c52e54d708162b,ShellScripts,Duplicate of lab2_q2.3_p1_img08.png
+lab2_q2.3_p1_img01.png,Lab2_Q2.3.pdf,5,1,5b866e56a4a6512c0b1f488848a265111af7b050d3c567aee533009b10bc4c16,ShellScripts,Duplicate of lab2_q2.3_p1_img01.png
+lab2_q2.3_p1_img02.jpeg,Lab2_Q2.3.pdf,5,2,0d7aaae52971df209144e454ef81fd07f55b091e7a4aacb38a3240718ccc931d,ShellScripts,Duplicate of lab2_q2.3_p1_img02.jpeg
+lab2_q2.3_p1_img03.png,Lab2_Q2.3.pdf,5,3,3a7faea19cc22acfc3ad1edb50e22f3eeaff80cb41e2d72020af401c9590d243,ShellScripts,Duplicate of lab2_q2.3_p1_img03.png
+lab2_q2.3_p1_img04.png,Lab2_Q2.3.pdf,5,4,9179fc56845e754d7054239c2386714040697aa4d75c68219f023d25816da710,ShellScripts,Duplicate of lab2_q2.3_p1_img04.png
+lab2_q2.3_p1_img05.png,Lab2_Q2.3.pdf,5,5,d69d0ed93de1f89fc878f71fd6ed0a877b882f875f87da18945cbba3e1bb2871,ShellScripts,Duplicate of lab2_q2.3_p1_img05.png
+lab2_q2.3_p1_img06.png,Lab2_Q2.3.pdf,5,6,605ab31221fbdc8909a6bb6a7fa4cdc4500793cd2c6bb4380783322455ed46d4,ShellScripts,Duplicate of lab2_q2.3_p1_img06.png
+lab2_q2.3_p1_img07.png,Lab2_Q2.3.pdf,5,7,ce328177d7e4db56db4276594d1fa88b22e8e338400190d198b5f3672206c438,ShellScripts,Duplicate of lab2_q2.3_p1_img07.png
+lab2_q2.3_p1_img08.png,Lab2_Q2.3.pdf,5,8,ac245480f0c6a3dfed10b7f88d5940a6854a875423f62cef32c52e54d708162b,ShellScripts,Duplicate of lab2_q2.3_p1_img08.png
+lab2_q2.3_p1_img01.png,Lab2_Q2.3.pdf,6,1,5b866e56a4a6512c0b1f488848a265111af7b050d3c567aee533009b10bc4c16,ShellScripts,Duplicate of lab2_q2.3_p1_img01.png
+lab2_q2.3_p1_img02.jpeg,Lab2_Q2.3.pdf,6,2,0d7aaae52971df209144e454ef81fd07f55b091e7a4aacb38a3240718ccc931d,ShellScripts,Duplicate of lab2_q2.3_p1_img02.jpeg
+lab2_q2.3_p1_img03.png,Lab2_Q2.3.pdf,6,3,3a7faea19cc22acfc3ad1edb50e22f3eeaff80cb41e2d72020af401c9590d243,ShellScripts,Duplicate of lab2_q2.3_p1_img03.png
+lab2_q2.3_p1_img04.png,Lab2_Q2.3.pdf,6,4,9179fc56845e754d7054239c2386714040697aa4d75c68219f023d25816da710,ShellScripts,Duplicate of lab2_q2.3_p1_img04.png
+lab2_q2.3_p1_img05.png,Lab2_Q2.3.pdf,6,5,d69d0ed93de1f89fc878f71fd6ed0a877b882f875f87da18945cbba3e1bb2871,ShellScripts,Duplicate of lab2_q2.3_p1_img05.png
+lab2_q2.3_p1_img06.png,Lab2_Q2.3.pdf,6,6,605ab31221fbdc8909a6bb6a7fa4cdc4500793cd2c6bb4380783322455ed46d4,ShellScripts,Duplicate of lab2_q2.3_p1_img06.png
+lab2_q2.3_p1_img07.png,Lab2_Q2.3.pdf,6,7,ce328177d7e4db56db4276594d1fa88b22e8e338400190d198b5f3672206c438,ShellScripts,Duplicate of lab2_q2.3_p1_img07.png
+lab2_q2.3_p1_img08.png,Lab2_Q2.3.pdf,6,8,ac245480f0c6a3dfed10b7f88d5940a6854a875423f62cef32c52e54d708162b,ShellScripts,Duplicate of lab2_q2.3_p1_img08.png
+lab2_q2.4_p1_img01.png,Lab2_Q2.4.pdf,1,1,fe610411c52db0c9e430f5b2d6a13393272d9ac60a02b0d5f7fff772312aca09,ShellScripts,"Screenshot from Lab2 Q2.4, page 1"
+lab2_q2.4_p1_img02.png,Lab2_Q2.4.pdf,1,2,113bcef28b719c33099a908e2f40b532a90fbc62dab144aa1525be5ef83ec23d,ShellScripts,"Screenshot from Lab2 Q2.4, page 1"
+lab2_q2.4_p1_img03.png,Lab2_Q2.4.pdf,1,3,984b4bdf57c3c673dcf13945672e95f878a7bcdcb3c48902a84c9dc232e70eec,ShellScripts,"Screenshot from Lab2 Q2.4, page 1"
+lab2_q2.4_p1_img04.png,Lab2_Q2.4.pdf,1,4,f7df2965504e147641181194f59bf47aab889e63ddf6ff5e676ebbf7d4fc1e7d,ShellScripts,"Screenshot from Lab2 Q2.4, page 1"
+lab2_q2.4_p1_img01.png,Lab2_Q2.4.pdf,2,1,fe610411c52db0c9e430f5b2d6a13393272d9ac60a02b0d5f7fff772312aca09,ShellScripts,Duplicate of lab2_q2.4_p1_img01.png
+lab2_q2.4_p1_img02.png,Lab2_Q2.4.pdf,2,2,113bcef28b719c33099a908e2f40b532a90fbc62dab144aa1525be5ef83ec23d,ShellScripts,Duplicate of lab2_q2.4_p1_img02.png
+lab2_q2.4_p1_img03.png,Lab2_Q2.4.pdf,2,3,984b4bdf57c3c673dcf13945672e95f878a7bcdcb3c48902a84c9dc232e70eec,ShellScripts,Duplicate of lab2_q2.4_p1_img03.png
+lab2_q2.4_p1_img04.png,Lab2_Q2.4.pdf,2,4,f7df2965504e147641181194f59bf47aab889e63ddf6ff5e676ebbf7d4fc1e7d,ShellScripts,Duplicate of lab2_q2.4_p1_img04.png
+lab2_q2.4_p1_img01.png,Lab2_Q2.4.pdf,3,1,fe610411c52db0c9e430f5b2d6a13393272d9ac60a02b0d5f7fff772312aca09,ShellScripts,Duplicate of lab2_q2.4_p1_img01.png
+lab2_q2.4_p1_img02.png,Lab2_Q2.4.pdf,3,2,113bcef28b719c33099a908e2f40b532a90fbc62dab144aa1525be5ef83ec23d,ShellScripts,Duplicate of lab2_q2.4_p1_img02.png
+lab2_q2.4_p1_img03.png,Lab2_Q2.4.pdf,3,3,984b4bdf57c3c673dcf13945672e95f878a7bcdcb3c48902a84c9dc232e70eec,ShellScripts,Duplicate of lab2_q2.4_p1_img03.png
+lab2_q2.4_p1_img04.png,Lab2_Q2.4.pdf,3,4,f7df2965504e147641181194f59bf47aab889e63ddf6ff5e676ebbf7d4fc1e7d,ShellScripts,Duplicate of lab2_q2.4_p1_img04.png
+lab2_q2.5_p1_img01.png,Lab2_Q2.5.pdf,1,1,f7d84f58f10c8a6972df6d07c55a83ede372baa18877a46d392c1f84b1e6a50d,ShellScripts,"Screenshot from Lab2 Q2.5, page 1"
+lab2_q2.5_p1_img02.png,Lab2_Q2.5.pdf,1,2,d29984faa0a8073b4fce0a151fd8d5020db14ee6a8a84a8ade16e27de5a1d253,ShellScripts,"Screenshot from Lab2 Q2.5, page 1"
+lab2_q2.5_p1_img03.jpeg,Lab2_Q2.5.pdf,1,3,d7e42d02b244218fe3affbe49f99058b9d96f5d3005a8f4297a3335fcc30dd6c,ShellScripts,"Screenshot from Lab2 Q2.5, page 1"
+lab2_q2.5_p1_img01.png,Lab2_Q2.5.pdf,2,1,f7d84f58f10c8a6972df6d07c55a83ede372baa18877a46d392c1f84b1e6a50d,ShellScripts,Duplicate of lab2_q2.5_p1_img01.png
+lab2_q2.5_p1_img02.png,Lab2_Q2.5.pdf,2,2,d29984faa0a8073b4fce0a151fd8d5020db14ee6a8a84a8ade16e27de5a1d253,ShellScripts,Duplicate of lab2_q2.5_p1_img02.png
+lab2_q2.5_p1_img03.jpeg,Lab2_Q2.5.pdf,2,3,d7e42d02b244218fe3affbe49f99058b9d96f5d3005a8f4297a3335fcc30dd6c,ShellScripts,Duplicate of lab2_q2.5_p1_img03.jpeg
+lab2_q2.5_p1_img01.png,Lab2_Q2.5.pdf,3,1,f7d84f58f10c8a6972df6d07c55a83ede372baa18877a46d392c1f84b1e6a50d,ShellScripts,Duplicate of lab2_q2.5_p1_img01.png
+lab2_q2.5_p1_img02.png,Lab2_Q2.5.pdf,3,2,d29984faa0a8073b4fce0a151fd8d5020db14ee6a8a84a8ade16e27de5a1d253,ShellScripts,Duplicate of lab2_q2.5_p1_img02.png
+lab2_q2.5_p1_img03.jpeg,Lab2_Q2.5.pdf,3,3,d7e42d02b244218fe3affbe49f99058b9d96f5d3005a8f4297a3335fcc30dd6c,ShellScripts,Duplicate of lab2_q2.5_p1_img03.jpeg
+lab2_q2.6_p1_img01.jpeg,Lab2_Q2.6.pdf,1,1,4a9f17192c9b7ad83b433c44b83308e9f2825cbc54eeef2634c2d8c601041fc7,ShellScripts,"Screenshot from Lab2 Q2.6, page 1"
+lab2_q2.6_p1_img02.jpeg,Lab2_Q2.6.pdf,1,2,76d658e019648289ca0185428e04275163466cf2acdc48466a9a7b9dfab78982,ShellScripts,"Screenshot from Lab2 Q2.6, page 1"
+lab2_q2.6_p1_img03.jpeg,Lab2_Q2.6.pdf,1,3,804168f8a0170f73e94dc04bd483700118e0a7b23015c4b75879d9875c7d88fe,ShellScripts,"Screenshot from Lab2 Q2.6, page 1"
+lab2_q2.6_p1_img01.jpeg,Lab2_Q2.6.pdf,2,1,4a9f17192c9b7ad83b433c44b83308e9f2825cbc54eeef2634c2d8c601041fc7,ShellScripts,Duplicate of lab2_q2.6_p1_img01.jpeg
+lab2_q2.6_p1_img02.jpeg,Lab2_Q2.6.pdf,2,2,76d658e019648289ca0185428e04275163466cf2acdc48466a9a7b9dfab78982,ShellScripts,Duplicate of lab2_q2.6_p1_img02.jpeg
+lab2_q2.6_p1_img03.jpeg,Lab2_Q2.6.pdf,2,3,804168f8a0170f73e94dc04bd483700118e0a7b23015c4b75879d9875c7d88fe,ShellScripts,Duplicate of lab2_q2.6_p1_img03.jpeg
+lab3_q3.1_p2_img01.jpeg,Lab3_Q3.1.pdf,2,1,2afb42346adc9684bda3a221730df93d85c55906c4ff48796249752538cf722a,API,"Screenshot from Lab3 Q3.1, page 2"
+lab3_q3.1_p3_img01.jpeg,Lab3_Q3.1.pdf,3,1,19e68950146911dc7c4593705d5024e6072792010c72c6dac36ec6109e9717d5,API,"Screenshot from Lab3 Q3.1, page 3"
+lab3_q3.1_p4_img01.jpeg,Lab3_Q3.1.pdf,4,1,43a94606c8154c045e6549d5cecf30da69a359435eac0442505f661fb81a8272,API,"Screenshot from Lab3 Q3.1, page 4"
+lab3_q3.1_p4_img02.jpeg,Lab3_Q3.1.pdf,4,2,f7aa5ed6e8cf7e52feef3ef2fe2c1e6e3edd1b2ab98495883313bb3994c83329,API,"Screenshot from Lab3 Q3.1, page 4"
+lab3_q3.1_p5_img01.jpeg,Lab3_Q3.1.pdf,5,1,eca29e83e0790e0547138bd1a3a89db8bf257550e10aedc5b84628dac40c4f11,API,"Screenshot from Lab3 Q3.1, page 5"
+lab3_q3.1_p6_img01.jpeg,Lab3_Q3.1.pdf,6,1,c44897470934e458b954ff65325e6b5d529d5359a2bccf90ca44895e35c33cc3,API,"Screenshot from Lab3 Q3.1, page 6"
+lab3_q3.2_p2_img01.jpeg,Lab3_Q3.2.pdf,2,1,3890056df658e15175de2cbb23d72670a7f390fed021839cab066150cab6e4d8,API,"Screenshot from Lab3 Q3.2, page 2"
+lab3_q3.2_p3_img01.jpeg,Lab3_Q3.2.pdf,3,1,ed2c87a418331cbe61c8a1cfff1efe11687c86deb38340e41b623171954bab68,API,"Screenshot from Lab3 Q3.2, page 3"
+lab3_q3.2_p4_img01.jpeg,Lab3_Q3.2.pdf,4,1,8520c8c8af4f85ce779e38989470cd95558826a13007546b387c2be992a762f0,API,"Screenshot from Lab3 Q3.2, page 4"
+lab3_q3.2_p5_img01.jpeg,Lab3_Q3.2.pdf,5,1,e2e9031b1ec62e63cab25ef81c751974c010e7e806e59ee5a2820641a5167689,API,"Screenshot from Lab3 Q3.2, page 5"
+lab3_q3.2_p5_img02.jpeg,Lab3_Q3.2.pdf,5,2,65e0f936f19949cbb3cee0f8072cdf80c6cd9847456e8e96ae6380bc344d9e33,API,"Screenshot from Lab3 Q3.2, page 5"
+lab3_q3.2_p7_img01.jpeg,Lab3_Q3.2.pdf,7,1,2d067c874e01e433603215430cf8c55270badf461b50e1eeaa97bbffce2d8ce6,API,"Screenshot from Lab3 Q3.2, page 7"
+lab3_q3.3_p2_img01.jpeg,Lab3_Q3.3.pdf,2,1,1e744fd10f71ba33ab0c78edf3cfebe3af2a50bae03669d5854af6c78cd0192d,API,"Screenshot from Lab3 Q3.3, page 2"
+lab3_q3.3_p3_img01.jpeg,Lab3_Q3.3.pdf,3,1,cbe2640f1aaa772d1a677d5b38dfecfe2f3e0b6f7613d230b6d48f2c4300a3d1,API,"Screenshot from Lab3 Q3.3, page 3"
+lab3_q3.3_p3_img02.jpeg,Lab3_Q3.3.pdf,3,2,fbe9c6c35948891bd1790b3bf20179079e541c0ec8470b15b3777df702f4a105,API,"Screenshot from Lab3 Q3.3, page 3"
+lab3_q3.3_p4_img01.jpeg,Lab3_Q3.3.pdf,4,1,a7e7ba1bd9f40647769e5543a51b482f6177bd073f699c08cf64f3ec33e226e6,API,"Screenshot from Lab3 Q3.3, page 4"
+lab3_q3.3_p5_img01.jpeg,Lab3_Q3.3.pdf,5,1,0eb3fc0aa29aa6b8d1dc023d2910227c0f2394a3bd8dc5c155f9803a4c082ac3,API,"Screenshot from Lab3 Q3.3, page 5"
+lab3_q3.3_p5_img02.jpeg,Lab3_Q3.3.pdf,5,2,5aaff98ed72f05da4b8c93fd7a8167fb281ba1b99a1399840af25fcf93bf2930,API,"Screenshot from Lab3 Q3.3, page 5"
+lab3_q3.3_p6_img01.jpeg,Lab3_Q3.3.pdf,6,1,8bdd0e6aca1a404cec4a1b953250a700dfb2f8240dbdb6d9069e6d454ed2e465,API,"Screenshot from Lab3 Q3.3, page 6"
+lab3_q3.3_p7_img01.jpeg,Lab3_Q3.3.pdf,7,1,0f532aa77ffd9899c381763faf1947a302186d188ea0570400b7b29750d6242b,API,"Screenshot from Lab3 Q3.3, page 7"
+lab3_q3.4_p3_img01.jpeg,Lab3_Q3.4.pdf,3,1,d2ccac7d07d2ed883c7d0280b2a256c5f968f027f419075302dcf24a5177e0b3,API,"Screenshot from Lab3 Q3.4, page 3"
+lab3_q3.4_p4_img01.jpeg,Lab3_Q3.4.pdf,4,1,3f3ce6e80c4bea9d98ba0ae2b1e850d26ae639cd01487efdbbbfa35f2ee57018,API,"Screenshot from Lab3 Q3.4, page 4"
+lab3_q3.4_p5_img01.jpeg,Lab3_Q3.4.pdf,5,1,ef968b8863bbabde7473bda75da72af0f2629e7ce3d5fd23b0b166612cf895f4,API,"Screenshot from Lab3 Q3.4, page 5"
+lab3_q3.4_p6_img01.jpeg,Lab3_Q3.4.pdf,6,1,3ca3a89393ea3c8a7d10835043c4ca76422cb0f4fa95c6b4fa999c3d4b8db90d,API,"Screenshot from Lab3 Q3.4, page 6"
+lab3_q3.4_p7_img01.jpeg,Lab3_Q3.4.pdf,7,1,129e7c97612056b9edebb0d190565a1f0dae6fd5da9046b0d6e76f9156b25822,API,"Screenshot from Lab3 Q3.4, page 7"
+lab3_q3.5_p2_img01.jpeg,Lab3_Q3.5.pdf,2,1,c9bce95c9715f16146a53bab2b2a1da24a504bd347b5f478430d5dcf64beb96d,API,"Screenshot from Lab3 Q3.5, page 2"
+lab3_q3.5_p3_img01.jpeg,Lab3_Q3.5.pdf,3,1,5bf9cfe05c1379899e270f929db2393e05110e6fdcfcb7a54e9e3bdeca27c8e1,API,"Screenshot from Lab3 Q3.5, page 3"
+lab3_q3.5_p4_img01.jpeg,Lab3_Q3.5.pdf,4,1,27f33de5673b79fc4ccb5fdbd1294234d727885f1bf17b2642f2972336691d6c,API,"Screenshot from Lab3 Q3.5, page 4"
+lab3_q3.5_p5_img01.jpeg,Lab3_Q3.5.pdf,5,1,c9ce74ad51e097058ba9be866632446404b0217ebbdf7cbbcf51267c9adc1da2,API,"Screenshot from Lab3 Q3.5, page 5"
+lab3_q3.5_p6_img01.jpeg,Lab3_Q3.5.pdf,6,1,1115a1f6671efd7fe304624d69fa60881c0a1fa3ad4849971c17f97902daa56d,API,"Screenshot from Lab3 Q3.5, page 6"
+lab3_q3.5_p7_img01.jpeg,Lab3_Q3.5.pdf,7,1,8d32ee7fc2df3340e8b9e6f186b001c8b07d930647db9af56f53ee50a989b1a5,API,"Screenshot from Lab3 Q3.5, page 7"
+lab3_q3.5_p8_img01.jpeg,Lab3_Q3.5.pdf,8,1,0e7a04b1180d3a659cb2c38a5cfb29b1a9897f42bd17d3d6526ca2a83ce39c59,API,"Screenshot from Lab3 Q3.5, page 8"
+lab3_q3.6_p2_img01.jpeg,Lab3_Q3.6.pdf,2,1,df81a2dd1e9d9940ef3756030319ab931f1cc1dd371c515201a4bc79ea3675fb,API,"Screenshot from Lab3 Q3.6, page 2"
+lab3_q3.6_p3_img01.jpeg,Lab3_Q3.6.pdf,3,1,f0fa37a5438a636a949f5e24b280ce9fa66b658a988d5d41243cbc90b6c9988e,API,"Screenshot from Lab3 Q3.6, page 3"
+lab3_q3.6_p4_img01.jpeg,Lab3_Q3.6.pdf,4,1,000586a608803f5bbce62ad8984b819e88286d13e38695e7fde37e764887694d,API,"Screenshot from Lab3 Q3.6, page 4"
+lab3_q3.6_p5_img01.jpeg,Lab3_Q3.6.pdf,5,1,94073c10a488e106845c4fec948f404af77bfc42b57c1f1eed3e4fea79f4e2fb,API,"Screenshot from Lab3 Q3.6, page 5"
+lab3_q3.6_p6_img01.jpeg,Lab3_Q3.6.pdf,6,1,9fd6f89d0e96f21222e1d3db21abc8812633381ff35ef8cbed7facda39bda5f5,API,"Screenshot from Lab3 Q3.6, page 6"
+lab3_q3.6_p7_img01.jpeg,Lab3_Q3.6.pdf,7,1,637a6c28f4516c26adb11fccdfa17210e44b66e245dadb034626c26b9c852ffa,API,"Screenshot from Lab3 Q3.6, page 7"
+lab3_q3.6_p8_img01.jpeg,Lab3_Q3.6.pdf,8,1,4ee6c1d39ee6c01bb10c104820c23045d1a6c8365e79d939aaaa1bdc356410a6,API,"Screenshot from Lab3 Q3.6, page 8"
+lab3_q3.6_p9_img01.jpeg,Lab3_Q3.6.pdf,9,1,ee77201731fe1385e9eda2675376a79fe7e11ba139ec6bd70ec3213658cce38f,API,"Screenshot from Lab3 Q3.6, page 9"
+lab3_q3.6_p10_img01.jpeg,Lab3_Q3.6.pdf,10,1,d3bb2bbceb1d8fa09192683c7ff171b39fcaffffaf75985769db5a0ed45a5769,API,"Screenshot from Lab3 Q3.6, page 10"
+lab4_q4.1_p2_img01.jpeg,Lab4_Q4.1.pdf,2,1,742b4a0b0536bb1845f50513bf8a867d79f8f83539c0c6d8e04c2aa9841c9cb9,Portfolio,"Screenshot from Lab4 Q4.1, page 2"
+lab4_q4.1_p3_img01.jpeg,Lab4_Q4.1.pdf,3,1,2c6a3be413254323f1a82622058d03ac76635b826ea46592ed22f285e07b3a4f,Portfolio,"Screenshot from Lab4 Q4.1, page 3"
+lab4_q4.1_p4_img01.jpeg,Lab4_Q4.1.pdf,4,1,06629103988e216f0b7299e184e2f63972983f6ffd411aa72d7c84fe5ff2393c,Portfolio,"Screenshot from Lab4 Q4.1, page 4"
+lab4_q4.1_p4_img02.jpeg,Lab4_Q4.1.pdf,4,2,496ae42a096a88bdd42eee522be977e7a1c8c1eb0623f65f885f9a8e302a1a7d,Portfolio,"Screenshot from Lab4 Q4.1, page 4"
+lab4_q4.2_p2_img01.jpeg,Lab4_Q4.2.pdf,2,1,8014f2ce31d7d48e84265df6bc347118979bce60980c6619ebb62399cf7fc089,Portfolio,"Screenshot from Lab4 Q4.2, page 2"
+lab4_q4.2_p3_img01.jpeg,Lab4_Q4.2.pdf,3,1,ed5703e5baa7b07dc624a362c7da0fe87d3f54589a4fb9788a068607f949d9fe,Portfolio,"Screenshot from Lab4 Q4.2, page 3"
+lab4_q4.3_p2_img01.jpeg,Lab4_Q4.3.pdf,2,1,87eac2b432094e877d3fa11c26828c976c856eb2dd416626ec9d0cc1d98bb499,Portfolio,"Screenshot from Lab4 Q4.3, page 2"
+lab4_q4.3_p3_img01.jpeg,Lab4_Q4.3.pdf,3,1,5c50aa034efa986ebbb605d0c9ef2c13d0a58f55a66301629f54017292add91a,Portfolio,"Screenshot from Lab4 Q4.3, page 3"
+lab4_q4.3_p3_img02.jpeg,Lab4_Q4.3.pdf,3,2,acade55c152771fb3695a42c468e26eec7b883b1dbd766253724a3fabc46e2d5,Portfolio,"Screenshot from Lab4 Q4.3, page 3"
+lab4_q4.3_p4_img01.jpeg,Lab4_Q4.3.pdf,4,1,ff6096152e6c2b0f31dcf42926823f09d85ae723879e146ce90e19236b802ac2,Portfolio,"Screenshot from Lab4 Q4.3, page 4"
+lab4_q4.3_p5_img01.jpeg,Lab4_Q4.3.pdf,5,1,819f66ab3f5644059fad193c3b9fd1d5ef95c5010c5f90ae783b04d695a69561,Portfolio,"Screenshot from Lab4 Q4.3, page 5"
+lab4_q4.4_p2_img01.jpeg,Lab4_Q4.4.pdf,2,1,18e683181d61e156a5457983fe3eafd26a629c0196f5bf6f94400a28224c1ca5,Portfolio,"Screenshot from Lab4 Q4.4, page 2"
+lab4_q4.4_p3_img01.jpeg,Lab4_Q4.4.pdf,3,1,3878dce888df49a3828ecf0df972626cb469fc568221637043ba30b6acbaafc8,Portfolio,"Screenshot from Lab4 Q4.4, page 3"
+lab4_q4.4_p4_img01.jpeg,Lab4_Q4.4.pdf,4,1,473b4dfca2ebfb5b1a80f7a7c02374d388ee1bc6711c5d2d9f2f795a08fe11c1,Portfolio,"Screenshot from Lab4 Q4.4, page 4"
+lab4_q4.5_p2_img01.jpeg,Lab4_Q4.5.pdf,2,1,250de57b9bc10a8cc16210a3496ce3b47b53a3b7ae2bf24b9b48ceeb3e9449d4,Portfolio,"Screenshot from Lab4 Q4.5, page 2"
+lab4_q4.6_p2_img01.jpeg,Lab4_Q4.6.pdf,2,1,3793eeeb2fa73323885a1a6491cfe8d10095a4d3bc6528926861dee12cb18cc3,Portfolio,"Screenshot from Lab4 Q4.6, page 2"
+lab4_q4.6_p3_img01.jpeg,Lab4_Q4.6.pdf,3,1,95015d18456c081ebeb68c783d671a4b6e225d39c74575ad4277eee3ccb9e8c0,Portfolio,"Screenshot from Lab4 Q4.6, page 3"
+lab4_q4.6_p3_img01.jpeg,Lab4_Q4.6.pdf,4,1,95015d18456c081ebeb68c783d671a4b6e225d39c74575ad4277eee3ccb9e8c0,Portfolio,Duplicate of lab4_q4.6_p3_img01.jpeg
+lab4_q4.6_p2_img01.jpeg,Lab4_Q4.6.pdf,4,2,3793eeeb2fa73323885a1a6491cfe8d10095a4d3bc6528926861dee12cb18cc3,Portfolio,Duplicate of lab4_q4.6_p2_img01.jpeg
+lab4_q4.6_p5_img01.jpeg,Lab4_Q4.6.pdf,5,1,c07816da1b69894e63c4243578a787e4fa3127941773f389a5dea59f46f35de7,Portfolio,"Screenshot from Lab4 Q4.6, page 5"
+lab4_q4.6_p6_img01.jpeg,Lab4_Q4.6.pdf,6,1,e016613663e9e672cf24ff749b6f7a3adef467f0330b101149b8f22e99048272,Portfolio,"Screenshot from Lab4 Q4.6, page 6"
