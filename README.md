@@ -4,10 +4,10 @@
 Linux documentation, Bash automation, Git and REST API work, and a professional career
 layer, all in one public repository with evidence for every claim.
 
-![Course](https://img.shields.io/badge/CSE103-Computer%20Fundamentals%20%26%20Career%20Pathways-22d3ee?style=flat-square)
-![Programme](https://img.shields.io/badge/BCA-AI%20%26%20DS%20%C2%B7%20Section%20C-818cf8?style=flat-square)
-![Platform](https://img.shields.io/badge/Shell-Git%20Bash%20on%20Windows%2011-34d399?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Complete-22d3ee?style=flat-square)
+![Course](https://img.shields.io/badge/CSE103-Computer%20Fundamentals%20%26%20Career%20Pathways-0e7490?style=flat-square)
+![Programme](https://img.shields.io/badge/BCA-AI%20%26%20DS%20%C2%B7%20Section%20C-4338ca?style=flat-square)
+![Platform](https://img.shields.io/badge/Shell-Git%20Bash%20on%20Windows%2011-047857?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Complete-0e7490?style=flat-square)
 
 **Live site:** <https://somendra-mishra.github.io/DeveloperPortfolio>
 **GitHub:** [@Somendra-Mishra](https://github.com/Somendra-Mishra) ·
