@@ -159,16 +159,10 @@ standard-library Python script so the numbers are reproducible two independent w
 
 ## Profiles
 
-<table>
-<tr>
-<td><img src="Screenshots/github_profile.png" alt="GitHub profile page" width="420"></td>
-<td><img src="Screenshots/linkedin_profile.png" alt="LinkedIn profile page" width="420"></td>
-</tr>
-<tr>
-<td align="center"><em>GitHub — profile README and featured projects</em></td>
-<td align="center"><em>LinkedIn — headline, education, and project links</em></td>
-</tr>
-</table>
+The portfolio is presented on GitHub: a profile README that links the capstone, and a
+LinkedIn profile that carries the same headline and project links.
+
+![GitHub profile page showing the profile README and featured projects](Screenshots/github_profile.png)
 
 ## Screenshot evidence
 
