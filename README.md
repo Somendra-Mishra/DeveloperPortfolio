@@ -42,7 +42,7 @@ Supporting material:
 | Unique screenshots extracted | 100 |
 | Bash scripts, tested | 2 |
 | API endpoints analysed | 2 |
-| Conventional commits | 11 |
+| Conventional commits | 13 |
 | Website dependencies | 0 |
 
 ---
@@ -243,6 +243,8 @@ One conventional commit per deliverable:
 | 9 | `feat: add GitHub Pages portfolio website` |
 | 10 | `docs: extract and index screenshots from all 21 lab PDFs` |
 | 11 | `docs: polish README, evidence map and demo script` |
+| 12 | `docs: add GitHub profile screenshot` |
+| 13 | `docs: scope profile evidence to GitHub` |
 
 ```bash
 git log --oneline --reverse
