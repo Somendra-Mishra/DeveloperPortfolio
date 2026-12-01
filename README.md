@@ -157,6 +157,19 @@ standard-library Python script so the numbers are reproducible two independent w
 
 ---
 
+## Profiles
+
+<table>
+<tr>
+<td><img src="Screenshots/github_profile.png" alt="GitHub profile page" width="420"></td>
+<td><img src="Screenshots/linkedin_profile.png" alt="LinkedIn profile page" width="420"></td>
+</tr>
+<tr>
+<td align="center"><em>GitHub — profile README and featured projects</em></td>
+<td align="center"><em>LinkedIn — headline, education, and project links</em></td>
+</tr>
+</table>
+
 ## Screenshot evidence
 
 All 21 lab PDFs are preserved in [`Portfolio/lab_evidence/`](Portfolio/lab_evidence/), and
