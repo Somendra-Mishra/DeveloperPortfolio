@@ -33,6 +33,7 @@ Supporting material:
 | [`Screenshots/`](Screenshots/) | Every screenshot from the 21 lab PDFs, extracted and indexed in [`manifest.csv`](Screenshots/manifest.csv) |
 | [`docs/`](docs/) | [`EVIDENCE_MAP.md`](docs/EVIDENCE_MAP.md) — which file proves which outcome |
 | [`index.html`](index.html) | The GitHub Pages site (plain HTML and CSS, no build step) |
+| [`.nojekyll`](.nojekyll) | Tells GitHub Pages to serve the files as-is instead of running Jekyll |
 
 ## At a glance
 
