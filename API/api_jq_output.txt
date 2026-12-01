@@ -1,0 +1,10 @@
+=== jq GitHub profile fields ===
+{
+  "name": "Somendra Mishra",
+  "repos": 10,
+  "followers": 0,
+  "joined": "2026-09-05T03:02:32Z"
+}
+
+=== JSONPlaceholder post count ===
+100
