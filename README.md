@@ -42,7 +42,7 @@ Supporting material:
 | Unique screenshots extracted | 100 |
 | Bash scripts, tested | 2 |
 | API endpoints analysed | 2 |
-| Conventional commits | 13 |
+| Conventional commits | one per deliverable — see [commit trail](#commit-history) |
 | Website dependencies | 0 |
 
 ---
@@ -228,7 +228,7 @@ The full run sheet, including commands to type and likely questions, is in
 
 ## Commit history
 
-One conventional commit per deliverable:
+One conventional commit per deliverable, so the history reads as a build log:
 
 | # | Commit |
 |---|---|
@@ -245,6 +245,10 @@ One conventional commit per deliverable:
 | 11 | `docs: polish README, evidence map and demo script` |
 | 12 | `docs: add GitHub profile screenshot` |
 | 13 | `docs: scope profile evidence to GitHub` |
+| 14 | `docs: update commit trail to match history` |
+
+Later `docs:` commits only adjust wording in this README; no deliverable changed after
+commit 12.
 
 ```bash
 git log --oneline --reverse
