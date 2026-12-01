@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CSE103 Capstone Report - Somendra Mishra</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 20mm; }
+
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 9.8pt;
+    line-height: 1.45;
+    color: #17202e;
+  }
+  h1, h2, h3, h4 { margin: 0; font-weight: 700; }
+  p { margin: 0 0 6pt; }
+  a { color: #0e6e7d; text-decoration: none; }
+
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+
+  /* ---------- cover ---------- */
+  .cover {
+    background: #0a1120;
+    color: #e8edf5;
+    margin: -16mm -15mm 0;
+    padding: 22mm 18mm 14mm;
+    height: 296mm;
+    position: relative;
+    page-break-after: always;
+  }
+  .cover .rule {
+    width: 46mm; height: 3.2pt;
+    background: linear-gradient(90deg, #22d3ee, #818cf8);
+    margin-bottom: 10mm;
+  }
+  .cover .kicker {
+    font-size: 9pt; letter-spacing: 2.4pt; text-transform: uppercase;
+    color: #22d3ee; font-weight: 700; margin-bottom: 6mm;
+  }
+  .cover h1 { font-size: 33pt; line-height: 1.08; letter-spacing: -0.8pt; margin-bottom: 5mm; }
+  .cover h1 span { color: #22d3ee; }
+  .cover .sub { font-size: 13pt; color: #b7c3d6; font-weight: 400; margin-bottom: 12mm; max-width: 130mm; }
+
+  .cover table.meta { width: 100%; border-collapse: collapse; font-size: 9.4pt; margin-bottom: 12mm; }
+  .cover table.meta td { padding: 2.6mm 0; border-top: 0.5pt solid #24314a; vertical-align: top; }
+  .cover table.meta td:first-child { color: #7d8ba3; width: 34mm; text-transform: uppercase; letter-spacing: 1pt; font-size: 7.6pt; }
+
+  .cover .shot { border: 0.6pt solid #24314a; border-radius: 3mm; overflow: hidden; }
+  .cover .shot img { width: 100%; display: block; }
+  .cover .foot {
+    position: absolute; left: 18mm; right: 18mm; bottom: 22mm;
+    display: flex; justify-content: space-between;
+    font-size: 8pt; color: #6b7a92;
+    border-top: 0.5pt solid #24314a; padding-top: 3mm;
+  }
+
+  /* ---------- generic ---------- */
+  .eyebrow {
+    font-size: 7.6pt; letter-spacing: 2pt; text-transform: uppercase;
+    color: #0e6e7d; font-weight: 700; margin-bottom: 2mm;
+  }
+  h2.section {
+    font-size: 19pt; letter-spacing: -0.3pt; line-height: 1.15;
+    padding-bottom: 2.4mm; border-bottom: 1.6pt solid #17202e;
+    margin-bottom: 4mm;
+  }
+  h2.section .num { color: #22a6bd; margin-right: 3mm; }
+  h3 { font-size: 11.6pt; margin: 6mm 0 2mm; color: #0b3b45; }
+  h4 { font-size: 9.8pt; margin: 4mm 0 1.4mm; color: #17202e; }
+  .lead { font-size: 10.6pt; color: #3d4a5c; margin-bottom: 5mm; }
+
+  table.data { width: 100%; border-collapse: collapse; font-size: 8.8pt; margin: 2mm 0 5mm; }
+  table.data th {
+    text-align: left; font-size: 7.6pt; letter-spacing: 0.8pt; text-transform: uppercase;
+    color: #55637a; border-bottom: 0.8pt solid #b9c3d1; padding: 1.8mm 2mm;
+    background: #f3f6fa;
+  }
+  table.data td { padding: 1.8mm 2mm; border-bottom: 0.5pt solid #dde3ec; vertical-align: top; }
+  table.data tr:last-child td { border-bottom: 0.8pt solid #b9c3d1; }
+  table.data td.mono, table.data th.mono { font-family: Consolas, "Courier New", monospace; font-size: 8.2pt; }
+
+  pre {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 8.1pt; line-height: 1.42;
+    background: #f5f7fa; border: 0.5pt solid #dde3ec; border-left: 2.4pt solid #22a6bd;
+    padding: 3mm 3.4mm; margin: 2mm 0 4mm; white-space: pre-wrap; word-break: break-word;
+    color: #1d2836;
+    page-break-inside: avoid; break-inside: avoid;
+  }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.6pt; background: #eef2f7; padding: 0 0.8mm; border-radius: 1mm; }
+  pre code { background: none; padding: 0; font-size: inherit; }
+
+  .callout {
+    border: 0.5pt solid #d7dee8; border-left: 2.6pt solid #818cf8;
+    background: #f7f8fd; padding: 3mm 3.6mm; margin: 2mm 0 4mm; font-size: 9pt;
+  }
+  .callout strong { color: #3b3f8f; }
+
+  .two { display: flex; gap: 5mm; }
+  .two > * { flex: 1; min-width: 0; }
+
+  figure { margin: 2mm 0 4mm; page-break-inside: avoid; break-inside: avoid; }
+  figure img { width: 100%; display: block; border: 0.5pt solid #cfd7e3; border-radius: 1.6mm; }
+  figcaption { font-size: 7.8pt; color: #5c6a80; margin-top: 1.4mm; }
+  figcaption b { color: #17202e; font-weight: 600; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3.4mm; }
+
+  .stats { display: flex; gap: 3mm; margin: 3mm 0 5mm; }
+  .stat { flex: 1; border: 0.5pt solid #d7dee8; border-radius: 2mm; padding: 3mm; }
+  .stat .n { font-size: 17pt; font-weight: 800; color: #0e6e7d; line-height: 1; }
+  .stat .l { font-size: 7.4pt; text-transform: uppercase; letter-spacing: 0.8pt; color: #6b7a92; margin-top: 1.4mm; }
+
+  .toc { margin-top: 4mm; }
+  .toc div {
+    display: flex; justify-content: space-between; gap: 6mm;
+    padding: 2.4mm 0; border-bottom: 0.5pt dotted #c6cfdc; font-size: 9.6pt;
+  }
+  .toc .t { color: #17202e; }
+  .toc .n { color: #22a6bd; font-weight: 700; margin-right: 3mm; }
+  .toc .p { color: #7d8ba3; font-variant-numeric: tabular-nums; }
+
+  .endnote { margin-top: 6mm; font-size: 8.4pt; color: #5c6a80; border-top: 0.5pt solid #dde3ec; padding-top: 3mm; }
+  .avoid-break { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="cover">
+  <div class="rule"></div>
+  <div class="kicker">CSE103 · Computer Fundamentals &amp; Career Pathways</div>
+  <h1>Developer<br><span>Portfolio</span></h1>
+  <div class="sub">
+    A capstone report on Linux system documentation, Bash automation, REST API
+    analysis, and a professional developer portfolio.
+  </div>
+
+  <table class="meta">
+    <tr><td>Student</td><td><strong>Somendra Mishra</strong></td></tr>
+    <tr><td>Roll number</td><td>2601060088</td></tr>
+    <tr><td>Programme</td><td>BCA (Artificial Intelligence &amp; Data Science), Section C</td></tr>
+    <tr><td>University</td><td>K.R. Mangalam University, Gurugram, Haryana</td></tr>
+    <tr><td>Repository</td><td>github.com/Somendra-Mishra/DeveloperPortfolio</td></tr>
+    <tr><td>Live site</td><td>somendra-mishra.github.io/DeveloperPortfolio</td></tr>
+    <tr><td>Submitted</td><td>1 December 2026</td></tr>
+  </table>
+
+  <div class="shot">
+    <img src="../Screenshots/github_pages_live.png" alt="The deployed portfolio website">
+  </div>
+
+  <div class="foot">
+    <span>Individual work · Section C · Batch 2026–29</span>
+    <span>CSE103 Capstone Report</span>
+  </div>
+</section>
+
+<!-- ================= CONTENTS ================= -->
+<section class="page">
+  <div class="eyebrow">Contents</div>
+  <h2 class="section">What this report covers</h2>
+  <p class="lead">
+    The capstone is submitted as a public GitHub repository. This report is the written
+    companion: it explains what was built, shows the evidence, and points to the file that
+    proves each claim.
+  </p>
+
+  <div class="toc">
+    <div><span><span class="n">01</span><span class="t">Summary and scope</span></span><span class="p">3</span></div>
+    <div><span><span class="n">02</span><span class="t">CO1 — Linux system documentation</span></span><span class="p">4</span></div>
+    <div><span><span class="n">03</span><span class="t">CO1 — Binary representation and command evidence</span></span><span class="p">6</span></div>
+    <div><span><span class="n">04</span><span class="t">CO2 — Shell scripting and automation</span></span><span class="p">8</span></div>
+    <div><span><span class="n">05</span><span class="t">CO2 — Backup automation and test cases</span></span><span class="p">10</span></div>
+    <div><span><span class="n">06</span><span class="t">CO3 — Git, GitHub and REST APIs</span></span><span class="p">12</span></div>
+    <div><span><span class="n">07</span><span class="t">CO3 — Analysis and results</span></span><span class="p">13</span></div>
+    <div><span><span class="n">08</span><span class="t">CO4 — Resume and learning roadmap</span></span><span class="p">14</span></div>
+    <div><span><span class="n">09</span><span class="t">CO4 — Profiles and portfolio website</span></span><span class="p">15</span></div>
+    <div><span><span class="n">10</span><span class="t">Evidence map and verification</span></span><span class="p">17</span></div>
+    <div><span><span class="n">11</span><span class="t">Screenshot appendix</span></span><span class="p">19</span></div>
+    <div><span><span class="n">12</span><span class="t">Declaration</span></span><span class="p">21</span></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">21</div><div class="l">Lab PDFs preserved</div></div>
+    <div class="stat"><div class="n">100</div><div class="l">Unique screenshots</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">Tested Bash scripts</div></div>
+    <div class="stat"><div class="n">20</div><div class="l">Conventional commits</div></div>
+  </div>
+
+  <div class="callout">
+    <strong>How to read the evidence.</strong> Every section ends with a short list of the
+    files that support it. Those paths are real files in the repository, not descriptions.
+    The full cross-reference is in <code>docs/EVIDENCE_MAP.md</code>.
+  </div>
+</section>
+
+<!-- ================= 01 SUMMARY ================= -->
+<section class="page">
+  <div class="eyebrow">Section 01</div>
+  <h2 class="section"><span class="num">01</span>Summary and scope</h2>
+
+  <p class="lead">
+    <code>DeveloperPortfolio</code> is a single public repository that satisfies all four
+    course outcomes of CSE103. Each outcome has its own folder, its own documentation, and
+    its own captured evidence.
+  </p>
+
+  <table class="data">
+    <tr><th>Outcome</th><th>Deliverable</th><th>Where</th><th>Proof</th></tr>
+    <tr>
+      <td><strong>CO1</strong><br>Linux</td>
+      <td>Workstation specification, command output, binary conversions</td>
+      <td class="mono">Linux/</td>
+      <td class="mono">system_profile.md<br>commands_output.txt</td>
+    </tr>
+    <tr>
+      <td><strong>CO2</strong><br>Scripting</td>
+      <td><code>sysinfo.sh</code> and <code>backup.sh</code>, executable and tested</td>
+      <td class="mono">ShellScripts/</td>
+      <td class="mono">sysinfo_output.txt<br>backup_output.txt<br>backup_demo.png</td>
+    </tr>
+    <tr>
+      <td><strong>CO3</strong><br>APIs</td>
+      <td>Live REST responses, <code>jq</code> extraction, Python analysis</td>
+      <td class="mono">API/</td>
+      <td class="mono">github_profile.json<br>api_jq_output.txt<br>python_output.txt</td>
+    </tr>
+    <tr>
+      <td><strong>CO4</strong><br>Portfolio</td>
+      <td>Resume, roadmap, profiles, live website</td>
+      <td class="mono">Portfolio/</td>
+      <td class="mono">resume.pdf<br>learning_roadmap.md<br>index.html</td>
+    </tr>
+  </table>
+
+  <h3>Working environment</h3>
+  <p>
+    All practical work was completed on a single Windows 11 laptop using <strong>Git Bash
+    (MINGW64)</strong> as the Unix shell. Git Bash provides the GNU toolchain required by the
+    labs — <code>awk</code>, <code>sed</code>, <code>tar</code>, <code>curl</code>,
+    <code>jq</code>, <code>df</code>, <code>ps</code> — but it does not ship
+    <code>lscpu</code>, <code>free</code>, or <code>lsblk</code>.
+  </p>
+  <p>
+    Rather than fabricate output, three small shims in <code>Linux/compat/</code> query the
+    same values through Windows CIM and print them in the shape of the real tools. The method
+    is disclosed in <code>Linux/README.md</code> and repeated in the system profile, so a
+    reader always knows which values came from native Linux tools and which came from the
+    Windows fallback.
+  </p>
+
+  <h3>Design decisions</h3>
+  <table class="data">
+    <tr><th>Decision</th><th>Reason</th></tr>
+    <tr><td>Git Bash, not WSL or a VM</td><td>One environment, no second operating system, and every command in the report can be re-run by the examiner on a Windows machine.</td></tr>
+    <tr><td>Disclose the compatibility shims</td><td>Honesty matters more than looking native. The shims are labelled, commented, and separated from the Linux folder's main documentation.</td></tr>
+    <tr><td>Two independent API analyses</td><td><code>jq</code> proves the data can be queried from the shell; the Python script proves the same values are reproducible with the standard library alone.</td></tr>
+    <tr><td>Static HTML website</td><td>No build step, no dependencies, and nothing that can break between submission and viva.</td></tr>
+  </table>
+</section>
+
+<!-- ================= 02 CO1 ================= -->
+<section class="page">
+  <div class="eyebrow">Section 02 · Course outcome 1</div>
+  <h2 class="section"><span class="num">02</span>Linux system documentation</h2>
+
+  <p class="lead">
+    The first outcome asks for a documented picture of the machine used for the labs: its
+    hardware, its operating system, and the commands that reveal both.
+  </p>
+
+  <h3>Workstation specification</h3>
+  <table class="data">
+    <tr><th>Component</th><th>Specification</th><th>Source</th></tr>
+    <tr><td>CPU</td><td>AMD Ryzen 5 7535U with Radeon Graphics</td><td class="mono">compat/lscpu</td></tr>
+    <tr><td>Cores / threads</td><td>6 physical cores, 12 logical processors</td><td class="mono">compat/lscpu</td></tr>
+    <tr><td>Total memory</td><td>14.8 GB</td><td class="mono">compat/free</td></tr>
+    <tr><td>Primary storage</td><td>477 GB NVMe SSD (KIOXIA KBG6AZNT512G)</td><td class="mono">compat/lsblk</td></tr>
+    <tr><td>Operating system</td><td>Microsoft Windows 11 Home Single Language</td><td class="mono">winver</td></tr>
+    <tr><td>Kernel</td><td>10.0.26300</td><td class="mono">uname -a</td></tr>
+    <tr><td>Architecture</td><td>x86_64</td><td class="mono">uname -a</td></tr>
+  </table>
+
+  <h3>Why three shims were necessary</h3>
+  <p>
+    Git Bash is a POSIX layer, not a Linux kernel. The utilities that read hardware directly
+    from <code>/proc</code> and <code>/sys</code> have nothing to read on Windows, so
+    <code>lscpu</code>, <code>free</code>, and <code>lsblk</code> are simply absent. Each shim
+    is a short Bash script that calls <code>powershell.exe -NoProfile</code> with a CIM query
+    and reformats the result:
+  </p>
+
+  <pre><code># Linux/compat/lscpu (abridged)
+powershell.exe -NoProfile -Command "
+  Get-CimInstance Win32_Processor | ForEach-Object {
+    'Model name: ' + \$_.Name.Trim()
+    'CPU(s): ' + \$_.NumberOfLogicalProcessors
+    'Core(s) per socket: ' + \$_.NumberOfCores
+  }"</code></pre>
+
+  <div class="callout">
+    <strong>Disclosure.</strong> These are compatibility wrappers, not the real Linux tools.
+    They read the same underlying values the kernel would expose and print them in a similar
+    layout, and the README states this plainly. No hardware value in this report is invented.
+  </div>
+
+  <div class="grid2">
+    <figure>
+      <img src="../Screenshots/lab1_q1.4_p7_img01.png" alt="Linux terminal session from Lab 1">
+      <figcaption><b>Figure 2.1</b> — Lab 1 terminal session: navigation and file inspection in Git Bash.</figcaption>
+    </figure>
+    <figure>
+      <img src="../Screenshots/lab1_q1.4_p5_img01.png" alt="File and permission commands from Lab 1">
+      <figcaption><b>Figure 2.2</b> — Lab 1: file permissions and directory operations.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 03 CO1 continued ================= -->
+<section class="page">
+  <div class="eyebrow">Section 03 · Course outcome 1</div>
+  <h2 class="section"><span class="num">03</span>Binary representation and command evidence</h2>
+
+  <h3>Decimal 75 to binary</h3>
+  <p>Repeated division by two, reading the remainders from the last line upwards:</p>
+  <table class="data">
+    <tr><th>Division</th><th>Quotient</th><th>Remainder</th></tr>
+    <tr><td>75 ÷ 2</td><td>37</td><td>1</td></tr>
+    <tr><td>37 ÷ 2</td><td>18</td><td>1</td></tr>
+    <tr><td>18 ÷ 2</td><td>9</td><td>0</td></tr>
+    <tr><td>9 ÷ 2</td><td>4</td><td>1</td></tr>
+    <tr><td>4 ÷ 2</td><td>2</td><td>0</td></tr>
+    <tr><td>2 ÷ 2</td><td>1</td><td>0</td></tr>
+    <tr><td>1 ÷ 2</td><td>0</td><td>1</td></tr>
+  </table>
+  <pre><code>75₁₀ = 1001011₂
+Check: 64 + 8 + 2 + 1 = 75₁₀</code></pre>
+
+  <h3>Binary 110101 to decimal</h3>
+  <table class="data">
+    <tr><th>Position</th><th>Weight</th><th>Bit</th><th>Contribution</th></tr>
+    <tr><td>5</td><td>32</td><td>1</td><td>32</td></tr>
+    <tr><td>4</td><td>16</td><td>1</td><td>16</td></tr>
+    <tr><td>3</td><td>8</td><td>0</td><td>0</td></tr>
+    <tr><td>2</td><td>4</td><td>1</td><td>4</td></tr>
+    <tr><td>1</td><td>2</td><td>0</td><td>0</td></tr>
+    <tr><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+  </table>
+  <pre><code>110101₂ = 32 + 16 + 0 + 4 + 0 + 1 = 53₁₀</code></pre>
+
+  <p>
+    Computers use binary internally because a digital circuit has two stable voltage states.
+    Those two states map cleanly onto 1 and 0, and a two-state signal is far more resistant to
+    noise than a signal that must distinguish ten voltage levels.
+  </p>
+
+  <h3>Captured command output</h3>
+  <pre><code>$ uname -a
+MINGW64_NT-10.0-26300 Batman 3.6.10-710e5275.x86_64 ... x86_64 Msys
+
+$ df -h
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  202G  171G   31G  85% /
+D:                    274G  115G  160G  42% /d
+
+$ compat/free
+              total        used        free
+Mem:            14.8 GB        8.7 GB        6.1 GB
+
+$ compat/lsblk
+NAME                         TYPE   SIZE
+KBG6AZNT512G LA KIOXIA       SSD      477G</code></pre>
+
+  <div class="callout">
+    <strong>Evidence files:</strong> <code>Linux/system_profile.md</code>,
+    <code>Linux/commands_output.txt</code>, <code>Linux/compat/lscpu</code>,
+    <code>Linux/compat/free</code>, <code>Linux/compat/lsblk</code>,
+    <code>Linux/README.md</code>.
+  </div>
+</section>
+
+<!-- ================= 04 CO2 ================= -->
+<section class="page">
+  <div class="eyebrow">Section 04 · Course outcome 2</div>
+  <h2 class="section"><span class="num">04</span>Shell scripting and automation</h2>
+
+  <p class="lead">
+    Two scripts cover the two halves of the outcome: reporting on a system, and protecting a
+    folder. Both are committed with the executable bit set, so they run as
+    <code>./script.sh</code> without an interpreter prefix.
+  </p>
+
+  <table class="data">
+    <tr><th>Script</th><th>Purpose</th><th>Key techniques</th></tr>
+    <tr>
+      <td class="mono">sysinfo.sh</td>
+      <td>Prints a formatted system health report</td>
+      <td>Functions, command substitution, <code>PATH</code> manipulation, PowerShell fallback</td>
+    </tr>
+    <tr>
+      <td class="mono">backup.sh</td>
+      <td>Creates a timestamped archive and logs the result</td>
+      <td>Argument validation, <code>tar</code>, <code>date</code> formatting, append-only log</td>
+    </tr>
+  </table>
+
+  <h3>sysinfo.sh</h3>
+  <p>
+    The script locates its own directory, adds <code>Linux/compat/</code> to
+    <code>PATH</code>, and then uses the shims automatically. Each section checks whether a
+    native tool exists before falling back to PowerShell.
+  </p>
+  <pre><code>#!/usr/bin/env bash
+# Author: Somendra Mishra | 2601060088
+set -u
+
+STUDENT_NAME="Somendra Mishra"
+ROLL_NUMBER="2601060088"
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" &amp;&amp; pwd)"
+REPO_ROOT="$(cd "$SCRIPT_DIR/.." &amp;&amp; pwd)"
+export PATH="$REPO_ROOT/Linux/compat:$PATH"
+
+print_rule() {
+  printf '%s\n' "------------------------------------------------------------"
+}
+
+printf 'System Information Report\n'
+printf 'Name: %s | Roll No: %s | Date: %s\n' \
+  "$STUDENT_NAME" "$ROLL_NUMBER" "$(date '+%Y-%m-%d %H:%M:%S')"
+
+printf '\nCPU\n'
+if command -v lscpu &gt;/dev/null 2&gt;&amp;1; then
+  lscpu | sed -n '1,3p'
+else
+  powershell.exe -NoProfile -Command "Get-CimInstance Win32_Processor ..."
+fi
+
+printf '\nTOP 3 PROCESSES BY CPU\n'
+powershell.exe -NoProfile -Command "Get-Process |
+  Sort-Object CPU -Descending | Select-Object -First 3 ..."</code></pre>
+
+  <h3>Sample output</h3>
+  <pre><code>------------------------------------------------------------
+System Information Report
+Name: Somendra Mishra | Roll No: 2601060088 | Date: 2026-12-01 18:46:44
+------------------------------------------------------------
+
+CPU
+Model name: AMD Ryzen 5 7535U with Radeon Graphics
+CPU(s): 12
+Core(s) per socket: 6
+
+MEMORY
+              total        used        free
+Mem:            14.8 GB        8.8 GB          6 GB
+
+TOP 3 PROCESSES BY CPU
+Process                          CPU(s)   Memory(MB)
+OpenCode                         637.80        137.2
+msedgewebview2                   582.38        372.0
+msedgewebview2                   477.05        108.4
+
+------------------------------------------------------------
+Report generated successfully.
+------------------------------------------------------------</code></pre>
+</section>
+
+<!-- ================= 05 CO2 continued ================= -->
+<section class="page">
+  <div class="eyebrow">Section 05 · Course outcome 2</div>
+  <h2 class="section"><span class="num">05</span>Backup automation and test cases</h2>
+
+  <p class="lead">
+    <code>backup.sh</code> is written defensively: it refuses to start unless it has exactly
+    one argument, and that argument is an existing directory.
+  </p>
+
+  <pre><code>#!/usr/bin/env bash
+# backup.sh - create a timestamped compressed backup of a folder.
+set -u
+
+if [ "$#" -ne 1 ]; then
+  echo "Usage: ./backup.sh &lt;folder&gt;"
+  exit 1
+fi
+
+SOURCE="$1"
+if [ ! -d "$SOURCE" ]; then
+  echo "Error: folder '$SOURCE' does not exist."
+  exit 1
+fi
+
+BACKUP_DIR="$HOME/DeveloperPortfolio_Backups"
+mkdir -p "$BACKUP_DIR"
+
+TIMESTAMP="$(date '+%Y-%m-%d_%H-%M-%S')"
+ARCHIVE="$BACKUP_DIR/backup_${TIMESTAMP}.tar.gz"
+SOURCE_PARENT="$(dirname "$SOURCE")"
+SOURCE_NAME="$(basename "$SOURCE")"
+
+if tar -czf "$ARCHIVE" -C "$SOURCE_PARENT" "$SOURCE_NAME" 2&gt;/dev/null; then
+  SIZE="$(du -h "$ARCHIVE" | cut -f1)"
+  echo "Backup created successfully: $ARCHIVE ($SIZE)"
+  echo "$(date '+%Y-%m-%d %H:%M:%S') | SUCCESS | $ARCHIVE | $SIZE" &gt;&gt; "$BACKUP_DIR/backup.log"
+else
+  echo "Error: backup failed for '$SOURCE'."
+  echo "$(date '+%Y-%m-%d %H:%M:%S') | FAILED | $SOURCE" &gt;&gt; "$BACKUP_DIR/backup.log"
+  exit 1
+fi</code></pre>
+
+  <h3>Test cases</h3>
+  <table class="data">
+    <tr><th>Case</th><th>Input</th><th>Expected</th><th>Observed</th></tr>
+    <tr><td>No argument</td><td><code>./backup.sh</code></td><td>Usage message, exit 1</td><td>Matches</td></tr>
+    <tr><td>Missing folder</td><td><code>./backup.sh /no/such/folder</code></td><td>Error message, exit 1</td><td>Matches</td></tr>
+    <tr><td>Valid folder</td><td><code>./backup.sh ../API</code></td><td>Archive created, logged</td><td>Matches, 23 MB archive</td></tr>
+  </table>
+
+  <div class="grid2">
+    <figure>
+      <img src="../Screenshots/backup_demo.png" alt="backup.sh success message in a terminal">
+      <figcaption><b>Figure 5.1</b> — A successful run, captured live from Windows Terminal.</figcaption>
+    </figure>
+    <figure>
+      <img src="../Screenshots/lab2_q2.1_p1_img01.png" alt="Lab 2 command-line tools">
+      <figcaption><b>Figure 5.2</b> — Lab 2: command-line tooling that the scripts build on.</figcaption>
+    </figure>
+  </div>
+
+  <div class="callout">
+    <strong>Why <code>set -u</code> and not <code>set -e</code>?</strong> <code>set -u</code>
+    catches unset variables. <code>set -e</code> is deliberately avoided so the script can
+    print its own error and write a <code>FAILED</code> log line instead of exiting silently.
+  </div>
+</section>
+
+<!-- ================= 06 CO3 ================= -->
+<section class="page">
+  <div class="eyebrow">Section 06 · Course outcome 3</div>
+  <h2 class="section"><span class="num">06</span>Git, GitHub and REST APIs</h2>
+
+  <p class="lead">
+    The third outcome has two parts: a repository that is well organised and well documented,
+    and evidence of consuming a real REST API.
+  </p>
+
+  <h3>What a REST API is</h3>
+  <p>
+    A REST API lets two programs communicate over HTTP using predictable URLs and standard
+    methods — GET, POST, PUT, DELETE. The server exposes resources; the client receives them,
+    usually as JSON. REST is stateless, so every request carries everything the server needs
+    to answer it.
+  </p>
+
+  <h3>Endpoints used</h3>
+  <table class="data">
+    <tr><th>Endpoint</th><th>Method</th><th>Status</th><th>Result</th></tr>
+    <tr><td class="mono">api.github.com/users/Somendra-Mishra</td><td>GET</td><td>200 OK</td><td>Profile object</td></tr>
+    <tr><td class="mono">jsonplaceholder.typicode.com/posts</td><td>GET</td><td>200 OK</td><td>Array of 100 posts</td></tr>
+  </table>
+
+  <h3>Extraction with jq</h3>
+  <pre><code>$ jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' \
+     API/github_profile.json
+{
+  "name": "Somendra Mishra",
+  "repos": 10,
+  "followers": 0,
+  "joined": "2026-09-05T03:02:32Z"
+}
+
+$ jq length API/sample_posts.json
+100</code></pre>
+
+  <table class="data">
+    <tr><th>Filter fragment</th><th>What it does</th></tr>
+    <tr><td class="mono">{ ... }</td><td>Builds a new JSON object from the selected fields</td></tr>
+    <tr><td class="mono">name:.name</td><td>Copies the GitHub <code>name</code> field into an output key called <code>name</code></td></tr>
+    <tr><td class="mono">repos:.public_repos</td><td>Renames <code>public_repos</code> to the shorter key <code>repos</code></td></tr>
+    <tr><td class="mono">followers:.followers</td><td>Copies the follower count unchanged</td></tr>
+    <tr><td class="mono">joined:.created_at</td><td>Renames the account creation timestamp to <code>joined</code></td></tr>
+    <tr><td class="mono">length</td><td>Returns the number of elements in the top-level array</td></tr>
+  </table>
+
+  <div class="callout">
+    <strong>Status codes observed.</strong> <code>200 OK</code> for both successful requests.
+    A <code>404 Not Found</code> was used during error-handling practice against a missing
+    resource, to confirm how the client behaves when the endpoint does not exist.
+  </div>
+</section>
+
+<!-- ================= 07 CO3 continued ================= -->
+<section class="page">
+  <div class="eyebrow">Section 07 · Course outcome 3</div>
+  <h2 class="section"><span class="num">07</span>Analysis and results</h2>
+
+  <h3>Second opinion in Python</h3>
+  <p>
+    The same two files are read by a standard-library Python script. It does not call the
+    network, so it proves the saved responses are readable and that the numbers do not depend
+    on <code>jq</code> or shell quoting.
+  </p>
+
+  <pre><code>from pathlib import Path
+import json
+
+BASE_DIR = Path(__file__).resolve().parent
+
+def load_json(filename):
+    with (BASE_DIR / filename).open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+profile = load_json("github_profile.json")
+posts = load_json("sample_posts.json")
+
+print(f"Name: {profile.get('name')}")
+print(f"Public repositories: {profile.get('public_repos')}")
+print(f"Followers: {profile.get('followers')}")
+print(f"Joined: {profile.get('created_at')}")
+print(f"Number of posts: {len(posts)}")</code></pre>
+
+  <pre><code>$ python API/analyze_api.py
+GitHub profile summary
+Name: Somendra Mishra
+Public repositories: 10
+Followers: 0
+Joined: 2026-09-05T03:02:32Z
+
+JSONPlaceholder summary
+Number of posts: 100
+First post id: 1
+First post title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit</code></pre>
+
+  <p>
+    The two tools agree on every value. That agreement is the point of the exercise: an
+    analysis is only trustworthy when a second, independent method reproduces it.
+  </p>
+
+  <div class="grid2">
+    <figure>
+      <img src="../Screenshots/lab3_q3.5_p2_img01.jpeg" alt="API analysis with curl and jq">
+      <figcaption><b>Figure 7.1</b> — Lab 3: querying a public API with <code>curl</code> and <code>jq</code>.</figcaption>
+    </figure>
+    <figure>
+      <img src="../Screenshots/lab3_q3.3_p5_img02.jpeg" alt="Pushing a repository to GitHub">
+      <figcaption><b>Figure 7.2</b> — Lab 3: pushing a local repository to GitHub.</figcaption>
+    </figure>
+  </div>
+
+  <div class="callout">
+    <strong>Evidence files:</strong> <code>API/github_profile.json</code>,
+    <code>API/sample_posts.json</code>, <code>API/api_jq_output.txt</code>,
+    <code>API/analyze_api.py</code>, <code>API/python_output.txt</code>,
+    <code>API/api_summary.md</code>.
+  </div>
+</section>
+
+<!-- ================= 08 CO4 ================= -->
+<section class="page">
+  <div class="eyebrow">Section 08 · Course outcome 4</div>
+  <h2 class="section"><span class="num">08</span>Resume and learning roadmap</h2>
+
+  <p class="lead">
+    The professional layer turns lab work into something a recruiter can read in two minutes:
+    a one-page resume, a semester plan, consistent profiles, and a live site.
+  </p>
+
+  <h3>Resume</h3>
+  <p>
+    <code>Portfolio/resume.pdf</code> is a single A4 page generated from
+    <code>resume.html</code> with headless Chrome. It is deliberately plain — one column,
+    standard headings, no images, no layout tables — so an applicant tracking system can parse
+    it. Sections: profile statement, education, technical skills, projects, certifications,
+    additional information.
+  </p>
+
+  <table class="data">
+    <tr><th>Section</th><th>Content</th></tr>
+    <tr><td>Profile</td><td>First-semester BCA (AI &amp; DS) student; Linux, Bash, Git, REST APIs; targeting Data Science &amp; AI/ML</td></tr>
+    <tr><td>Education</td><td>K.R. Mangalam University, Gurugram — BCA (AI &amp; DS), Section C, 2026–2029</td></tr>
+    <tr><td>Skills</td><td>Python (beginner), Bash, HTML, CSS · Git, GitHub, VS Code, Git Bash, curl, jq, Postman</td></tr>
+    <tr><td>Projects</td><td><code>DeveloperPortfolio</code> capstone and the CSE103 Lab 3 repository</td></tr>
+    <tr><td>Certifications</td><td>Google Data Analytics (planned), HackerRank Python (Basic) preparation</td></tr>
+  </table>
+
+  <h3>Six-semester roadmap</h3>
+  <p>
+    The roadmap starts from an honest self-assessment rather than a template. Each milestone
+    names the artefact it should produce, so progress is reviewable instead of assumed.
+  </p>
+
+  <table class="data">
+    <tr><th>Semester</th><th>Theme</th><th>Evidence to produce</th></tr>
+    <tr><td>1</td><td>Foundations — Linux, Bash, Git, APIs, documentation</td><td>This capstone repository</td></tr>
+    <tr><td>2</td><td>Programming depth — data structures, databases, SQL, web</td><td>DSA repository, SQL mini-project, Google Data Analytics certificate</td></tr>
+    <tr><td>3</td><td>Data science — NumPy, Pandas, statistics, visualisation</td><td>Two or more notebooks with written insights</td></tr>
+    <tr><td>4</td><td>Machine learning — supervised, unsupervised, evaluation</td><td>Reproducible ML repository with model card</td></tr>
+    <tr><td>5</td><td>Specialisation — deep learning basics, deployment, internship</td><td>Deployed demo and contribution record</td></tr>
+    <tr><td>6</td><td>Capstone and career launch</td><td>Final project, live demo, placement-ready portfolio</td></tr>
+  </table>
+
+  <div class="callout">
+    <strong>Named target:</strong> the Google Data Analytics Professional Certificate,
+    completed before the end of Semester 2.
+  </div>
+</section>
+
+<!-- ================= 09 CO4 continued ================= -->
+<section class="page">
+  <div class="eyebrow">Section 09 · Course outcome 4</div>
+  <h2 class="section"><span class="num">09</span>Profiles and portfolio website</h2>
+
+  <div class="grid2">
+    <figure>
+      <img src="../Screenshots/github_profile.png" alt="GitHub profile page">
+      <figcaption><b>Figure 9.1</b> — GitHub profile with the profile README and featured projects.</figcaption>
+    </figure>
+    <figure>
+      <img src="../Screenshots/linkedin_profile.png" alt="LinkedIn profile page">
+      <figcaption><b>Figure 9.2</b> — LinkedIn profile with headline, education, and public URL.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Consistency across platforms</h3>
+  <p>
+    The GitHub profile README, the LinkedIn headline, and the website hero all state the same
+    three things: BCA (AI &amp; DS) at K.R. Mangalam University, the current technical focus
+    (Linux, Bash, Git, APIs), and the intended specialisation. A recruiter who opens any one of
+    them gets the same picture.
+  </p>
+
+  <h3>The website</h3>
+  <p>
+    <code>index.html</code> is served by GitHub Pages from the <code>main</code> branch. It is
+    plain HTML and CSS with no build step and no dependencies. Sections: hero, about, skills
+    grouped by category, four project cards, a six-semester roadmap, and contact links.
+  </p>
+
+  <table class="data">
+    <tr><th>Property</th><th>Detail</th></tr>
+    <tr><td>URL</td><td>somendra-mishra.github.io/DeveloperPortfolio</td></tr>
+    <tr><td>Source</td><td><code>index.html</code> at the repository root</td></tr>
+    <tr><td>Hosting</td><td>GitHub Pages, legacy build, <code>main</code> / root</td></tr>
+    <tr><td>Dependencies</td><td>None — no framework, no package manager, no build step</td></tr>
+    <tr><td>Accessibility</td><td>Skip link, semantic landmarks, reduced-motion support, responsive to phone width</td></tr>
+  </table>
+
+  <figure>
+    <img src="../Screenshots/github_pages_live.png" alt="The live portfolio website">
+    <figcaption><b>Figure 9.3</b> — The deployed site at somendra-mishra.github.io/DeveloperPortfolio.</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 10 EVIDENCE ================= -->
+<section class="page">
+  <div class="eyebrow">Section 10</div>
+  <h2 class="section"><span class="num">10</span>Evidence map and verification</h2>
+
+  <p class="lead">
+    Every deliverable maps to a file, and every file can be opened. This is the same table as
+    <code>docs/EVIDENCE_MAP.md</code> in the repository.
+  </p>
+
+  <table class="data">
+    <tr><th>CO</th><th>Deliverable</th><th>Evidence file</th></tr>
+    <tr><td rowspan="4">CO1</td><td>System specification</td><td class="mono">Linux/system_profile.md</td></tr>
+    <tr><td>Raw command output</td><td class="mono">Linux/commands_output.txt</td></tr>
+    <tr><td>Compatibility shims</td><td class="mono">Linux/compat/lscpu · free · lsblk</td></tr>
+    <tr><td>Environment note</td><td class="mono">Linux/README.md</td></tr>
+
+    <tr><td rowspan="5">CO2</td><td>System health report</td><td class="mono">ShellScripts/sysinfo.sh</td></tr>
+    <tr><td>Backup automation</td><td class="mono">ShellScripts/backup.sh</td></tr>
+    <tr><td>Captured report</td><td class="mono">ShellScripts/sysinfo_output.txt</td></tr>
+    <tr><td>Three test cases</td><td class="mono">ShellScripts/backup_output.txt</td></tr>
+    <tr><td>Live screenshot</td><td class="mono">Screenshots/backup_demo.png</td></tr>
+
+    <tr><td rowspan="5">CO3</td><td>GitHub response</td><td class="mono">API/github_profile.json</td></tr>
+    <tr><td>Posts response</td><td class="mono">API/sample_posts.json</td></tr>
+    <tr><td>jq extraction</td><td class="mono">API/api_jq_output.txt</td></tr>
+    <tr><td>Python analysis</td><td class="mono">API/analyze_api.py · python_output.txt</td></tr>
+    <tr><td>Written answers</td><td class="mono">API/api_summary.md</td></tr>
+
+    <tr><td rowspan="5">CO4</td><td>Resume</td><td class="mono">Portfolio/resume.pdf</td></tr>
+    <tr><td>Roadmap</td><td class="mono">Portfolio/learning_roadmap.md</td></tr>
+    <tr><td>Demo script</td><td class="mono">Portfolio/demo_script.md</td></tr>
+    <tr><td>Website</td><td class="mono">index.html · .nojekyll</td></tr>
+    <tr><td>Lab PDFs</td><td class="mono">Portfolio/lab_evidence/ (21 files)</td></tr>
+  </table>
+
+  <h3>Verification commands</h3>
+  <p>Each of these was run from the repository root in Git Bash and completed without errors:</p>
+  <pre><code>./Linux/compat/lscpu
+./Linux/compat/free
+./Linux/compat/lsblk
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ../API
+./ShellScripts/backup.sh              # usage message, exit 1
+./ShellScripts/backup.sh /no/such     # error message, exit 1
+python API/analyze_api.py
+jq length API/sample_posts.json       # 100</code></pre>
+
+  <h3>Repository hygiene</h3>
+  <table class="data">
+    <tr><th>Check</th><th>Result</th></tr>
+    <tr><td>Executable bits on scripts and shims</td><td>Mode <code>100755</code>, confirmed with <code>git ls-files -s</code></td></tr>
+    <tr><td>Relative links in Markdown and HTML</td><td>240 checked, all resolve</td></tr>
+    <tr><td>Pages build</td><td>Built successfully from the latest commit</td></tr>
+    <tr><td>Working tree</td><td>Clean; local <code>HEAD</code> matches <code>origin/main</code></td></tr>
+  </table>
+</section>
+
+<!-- ================= 11 APPENDIX ================= -->
+<section class="page">
+  <div class="eyebrow">Section 11 · Appendix</div>
+  <h2 class="section"><span class="num">11</span>Screenshot appendix</h2>
+
+  <p class="lead">
+    All 21 lab PDFs were preserved, and every image embedded in them was extracted into
+    <code>Screenshots/</code> — 100 unique images after de-duplication, with 79 duplicate
+    records kept in the manifest.
+  </p>
+
+  <table class="data">
+    <tr><th>Section</th><th>Lab</th><th>Questions</th><th>Unique images</th></tr>
+    <tr><td>Linux</td><td>Lab 1</td><td>Q1.4</td><td>12</td></tr>
+    <tr><td>ShellScripts</td><td>Lab 2</td><td>Q2.1 – Q2.6</td><td>28</td></tr>
+    <tr><td>API</td><td>Lab 3</td><td>Q3.1 – Q3.6</td><td>41</td></tr>
+    <tr><td>Portfolio</td><td>Lab 4</td><td>Q4.1 – Q4.6</td><td>19</td></tr>
+    <tr><td><strong>Total</strong></td><td>21 PDFs</td><td></td><td><strong>100</strong></td></tr>
+  </table>
+
+  <div class="grid3">
+    <figure><img src="../Screenshots/lab1_q1.4_p3_img01.png" alt=""><figcaption><b>Fig A1</b> — Lab 1, directory listing.</figcaption></figure>
+    <figure><img src="../Screenshots/lab2_q2.3_p1_img01.png" alt=""><figcaption><b>Fig A2</b> — Lab 2, script execution.</figcaption></figure>
+    <figure><img src="../Screenshots/lab2_q2.5_p1_img01.png" alt=""><figcaption><b>Fig A3</b> — Lab 2, backup script.</figcaption></figure>
+    <figure><img src="../Screenshots/lab3_q3.1_p3_img01.jpeg" alt=""><figcaption><b>Fig A4</b> — Lab 3, Git initialisation.</figcaption></figure>
+    <figure><img src="../Screenshots/lab3_q3.2_p5_img01.jpeg" alt=""><figcaption><b>Fig A5</b> — Lab 3, commit history.</figcaption></figure>
+    <figure><img src="../Screenshots/lab3_q3.4_p6_img01.jpeg" alt=""><figcaption><b>Fig A6</b> — Lab 3, Markdown rendering.</figcaption></figure>
+    <figure><img src="../Screenshots/lab4_q4.3_p2_img01.jpeg" alt=""><figcaption><b>Fig A7</b> — Lab 4, repository layout.</figcaption></figure>
+    <figure><img src="../Screenshots/lab4_q4.4_p2_img01.jpeg" alt=""><figcaption><b>Fig A8</b> — Lab 4, coding platform.</figcaption></figure>
+    <figure><img src="../Screenshots/lab4_q4.6_p5_img01.jpeg" alt=""><figcaption><b>Fig A9</b> — Lab 4, portfolio page.</figcaption></figure>
+  </div>
+
+  <div class="endnote">
+    The complete gallery, with one entry per extracted image, is in
+    <code>Screenshots/README.md</code>. The machine-readable index is
+    <code>Screenshots/manifest.csv</code>.
+  </div>
+</section>
+
+<!-- ================= 12 DECLARATION ================= -->
+<section class="page">
+  <div class="eyebrow">Section 12</div>
+  <h2 class="section"><span class="num">12</span>Declaration</h2>
+
+  <p class="lead">
+    I declare that this capstone is my own individual work, completed for CSE103 at
+    K.R. Mangalam University.
+  </p>
+
+  <p>
+    The Linux documentation, the two Bash scripts, the API responses and analysis, the resume,
+    the learning roadmap, the profiles, and the website were produced by me during this course.
+    The 21 lab PDFs included in <code>Portfolio/lab_evidence/</code> are my own submissions and
+    are included as supporting evidence.
+  </p>
+  <p>
+    Where a tool was unavailable in the working environment — specifically
+    <code>lscpu</code>, <code>free</code>, and <code>lsblk</code> under Git Bash — the
+    substitution is documented rather than hidden. No output in this report was fabricated or
+    copied from another student.
+  </p>
+
+  <table class="data" style="margin-top: 10mm; width: 100%;">
+    <tr><th style="width: 50%">Student</th><th>Submission</th></tr>
+    <tr>
+      <td style="padding-top: 8mm;">
+        <strong>Somendra Mishra</strong><br>
+        Roll No. 2601060088<br>
+        BCA (AI &amp; DS), Section C<br>
+        K.R. Mangalam University
+      </td>
+      <td style="padding-top: 8mm;">
+        Repository: github.com/Somendra-Mishra/DeveloperPortfolio<br>
+        Live site: somendra-mishra.github.io/DeveloperPortfolio<br>
+        Email: somendram683@gmail.com<br>
+        Date: 1 December 2026
+      </td>
+    </tr>
+  </table>
+
+  <div class="endnote">
+    This report was generated from the repository contents on 1 December 2026. If a number
+    here ever disagrees with the repository, the repository is correct.
+  </div>
+</section>
+
+</body>
+</html>
