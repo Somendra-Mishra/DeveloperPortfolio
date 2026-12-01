@@ -159,10 +159,19 @@ standard-library Python script so the numbers are reproducible two independent w
 
 ## Profiles
 
-The portfolio is presented on GitHub: a profile README that links the capstone, and a
-LinkedIn profile that carries the same headline and project links.
+Both profiles carry the same headline, education, and project links, so the story is
+consistent wherever a recruiter looks.
 
-![GitHub profile page showing the profile README and featured projects](Screenshots/github_profile.png)
+<table>
+<tr>
+<td><img src="Screenshots/github_profile.png" alt="GitHub profile page" width="430"></td>
+<td><img src="Screenshots/linkedin_profile.png" alt="LinkedIn profile page" width="430"></td>
+</tr>
+<tr>
+<td align="center"><em>GitHub — profile README and featured projects</em></td>
+<td align="center"><em>LinkedIn — headline, education, and public profile URL</em></td>
+</tr>
+</table>
 
 ## Screenshot evidence
 
@@ -246,9 +255,9 @@ One conventional commit per deliverable, so the history reads as a build log:
 | 12 | `docs: add GitHub profile screenshot` |
 | 13 | `docs: scope profile evidence to GitHub` |
 | 14 | `docs: update commit trail to match history` |
+| 15 | `docs: add LinkedIn profile screenshot` |
 
-Later `docs:` commits only adjust wording in this README; no deliverable changed after
-commit 12.
+Later `docs:` commits add profile evidence and adjust wording; the live list is authoritative.
 
 ```bash
 git log --oneline --reverse

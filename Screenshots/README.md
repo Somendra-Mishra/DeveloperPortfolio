@@ -1,5 +1,19 @@
 # Screenshot Evidence Gallery
 
+## Live captures
+
+These images were captured from running software rather than extracted from a PDF, so they
+are not part of the manifest.
+
+| File | What it shows |
+|---|---|
+| [`backup_demo.png`](backup_demo.png) | `backup.sh` printing its success message in a real terminal window. |
+| [`github_profile.png`](github_profile.png) | The GitHub profile page with the profile README and featured projects. |
+| [`linkedin_profile.png`](linkedin_profile.png) | The LinkedIn profile page with headline, education, and public URL. |
+| [`github_pages_live.png`](github_pages_live.png) | The deployed portfolio site loaded from its public URL. |
+
+## Lab screenshots
+
 Every screenshot embedded in the 21 CSE103 lab PDFs has been extracted into this folder and indexed in [`manifest.csv`](manifest.csv). The 21 PDFs contain **100 unique images**; repeated images were extracted once and recorded as duplicate rows in the manifest.
 
 Each file is named `labN_qN.N_pPAGE_imgNN.ext`, so a filename alone identifies the lab, the question, the PDF page, and the image position on that page.

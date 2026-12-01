@@ -84,6 +84,7 @@ creation, commits, pushes, Markdown, API work, and debugging.
 | LinkedIn profile | <https://www.linkedin.com/in/somendra-mishra-7b3799430> | Consistent headline, education, and project links. |
 | Lab PDFs | [`Portfolio/lab_evidence/`](../Portfolio/lab_evidence/) | The 21 original lab documents, renamed and indexed. |
 | GitHub profile screenshot | [`Screenshots/github_profile.png`](../Screenshots/github_profile.png) | The profile page as it renders, including the profile README and featured projects. |
+| LinkedIn profile screenshot | [`Screenshots/linkedin_profile.png`](../Screenshots/linkedin_profile.png) | The signed-in profile page showing headline, education, location, and public URL. |
 | Live site screenshot | [`Screenshots/github_pages_live.png`](../Screenshots/github_pages_live.png) | The deployed Pages site loaded from its public URL. |
 
 **Lab evidence:** Lab 4 Q4.1–Q4.6 → 19 screenshots (`lab4_*`).
