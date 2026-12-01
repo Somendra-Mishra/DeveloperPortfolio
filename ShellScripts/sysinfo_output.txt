@@ -1,0 +1,23 @@
+------------------------------------------------------------
+System Information Report
+Name: Somendra Mishra | Roll No: 2601060088 | Date: 2026-12-01 18:46:44
+------------------------------------------------------------
+
+CPU
+Model name: AMD Ryzen 5 7535U with Radeon Graphics
+CPU(s): 12
+Core(s) per socket: 6
+
+MEMORY
+              total        used        free
+Mem:            14.8 GB        8.8 GB          6 GB
+
+TOP 3 PROCESSES BY CPU
+Process                          CPU(s)   Memory(MB)
+OpenCode                         637.80        137.2
+msedgewebview2                   582.38        372.0
+msedgewebview2                   477.05        108.4
+
+------------------------------------------------------------
+Report generated successfully.
+------------------------------------------------------------

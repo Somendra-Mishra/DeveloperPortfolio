@@ -1,0 +1,8 @@
+=== no argument ===
+Usage: ./backup.sh <folder>
+
+=== invalid folder ===
+Error: folder '/no/such/folder' does not exist.
+
+=== valid folder ===
+Backup created successfully: /c/Users/somen/DeveloperPortfolio_Backups/backup_2026-12-01_18-46-49.tar.gz (23M)
