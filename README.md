@@ -239,28 +239,22 @@ The full run sheet, including commands to type and likely questions, is in
 
 One conventional commit per deliverable, so the history reads as a build log:
 
-| # | Commit |
+| Scope | Representative commit |
 |---|---|
-| 1 | `chore: initialise DeveloperPortfolio structure and lab evidence` |
-| 2 | `docs: add system profile and Linux command outputs` |
-| 3 | `chore: mark Linux compatibility shims executable` |
-| 4 | `feat: add sysinfo and backup automation scripts` |
-| 5 | `docs: add sysinfo output and backup demo screenshot` |
-| 6 | `data: add GitHub and JSONPlaceholder API responses and summary` |
-| 7 | `docs: add technical resume PDF` |
-| 8 | `docs: add personalised learning roadmap` |
-| 9 | `feat: add GitHub Pages portfolio website` |
-| 10 | `docs: extract and index screenshots from all 21 lab PDFs` |
-| 11 | `docs: polish README, evidence map and demo script` |
-| 12 | `docs: add GitHub profile screenshot` |
-| 13 | `docs: scope profile evidence to GitHub` |
-| 14 | `docs: update commit trail to match history` |
-| 15 | `docs: add LinkedIn profile screenshot` |
-
-Later `docs:` commits add profile evidence and adjust wording; the live list is authoritative.
+| Scaffold | `chore: initialise DeveloperPortfolio structure and lab evidence` |
+| CO1 — Linux | `docs: add system profile and Linux command outputs` |
+| CO2 — scripts | `feat: add sysinfo and backup automation scripts` |
+| CO2 — evidence | `docs: add sysinfo output and backup demo screenshot` |
+| CO3 — APIs | `data: add GitHub and JSONPlaceholder API responses and summary` |
+| CO4 — resume | `docs: add technical resume PDF` |
+| CO4 — roadmap | `docs: add personalised learning roadmap` |
+| CO4 — website | `feat: add GitHub Pages portfolio website` |
+| Evidence | `docs: extract and index screenshots from all 21 lab PDFs` |
+| Profiles | `docs: add GitHub profile screenshot` · `docs: add LinkedIn profile screenshot` |
+| Presentation | `docs: polish README, evidence map and demo script` |
 
 ```bash
-git log --oneline --reverse
+git log --oneline --reverse   # full history, newest last
 ```
 
 ---

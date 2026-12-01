@@ -129,7 +129,7 @@ Each deliverable has its own conventional commit, so the history reads as a buil
 | `docs: extract and index screenshots from all 21 lab PDFs` | Evidence extraction |
 | `docs: polish README, evidence map and demo script` | Presentation |
 | `docs: add GitHub profile screenshot` | CO4 profile evidence |
-| `docs: scope profile evidence to GitHub` | Keep the published README free of broken links |
+| `docs: add LinkedIn profile screenshot` | CO4 profile evidence |
 
 Verify the current history with:
 
