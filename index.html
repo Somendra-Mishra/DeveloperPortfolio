@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Developer portfolio of Somendra Mishra, BCA (AI & DS) student at K.R. Mangalam University. Linux, Bash automation, Git/GitHub, REST APIs, and data science foundations.">
+  <title>Somendra Mishra — Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-soft: #0d1424;
+      --card: rgba(15, 23, 42, 0.78);
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --accent-2: #818cf8;
+      --accent-3: #34d399;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(34, 211, 238, 0.14), transparent 60%),
+        radial-gradient(800px 500px at 95% 0%, rgba(129, 140, 248, 0.16), transparent 55%),
+        radial-gradient(700px 500px at 50% 100%, rgba(52, 211, 153, 0.08), transparent 60%),
+        var(--bg);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    img { max-width: 100%; display: block; }
+
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--accent);
+      color: #041016;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      font-weight: 700;
+      z-index: 100;
+    }
+    .skip:focus { left: 0; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.72);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      font-weight: 900;
+      color: #041016;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 8px 24px rgba(34, 211, 238, 0.28);
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    nav.links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    nav.links a { font-weight: 600; }
+    nav.links a:hover { color: var(--text); }
+
+    .hero {
+      padding: 84px 0 56px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      border-radius: 999px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      background: rgba(34, 211, 238, 0.07);
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.05;
+      margin: 18px 0 12px;
+      letter-spacing: -1.5px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(120deg, var(--accent), var(--accent-2) 55%, var(--accent-3));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p.lead {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 620px;
+      margin: 0 0 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid transparent;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      color: #041016;
+      background: linear-gradient(135deg, var(--accent), var(--accent-3));
+      box-shadow: 0 12px 30px rgba(34, 211, 238, 0.25);
+    }
+    .btn-ghost {
+      color: var(--text);
+      border-color: var(--border);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.07); }
+
+    .profile-card {
+      position: relative;
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(7, 11, 20, 0.86));
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.25), transparent 35%, rgba(129, 140, 248, 0.2));
+      mask: linear-gradient(#000, transparent 55%);
+      pointer-events: none;
+    }
+
+    .avatar {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      color: #041016;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 16px 40px rgba(34, 211, 238, 0.24);
+      margin-bottom: 18px;
+    }
+
+    .profile-card h2 {
+      font-size: 22px;
+      margin: 0 0 4px;
+    }
+    .profile-card .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 18px;
+    }
+
+    .fact-list {
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+    }
+    .fact {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .fact span:first-child { color: var(--muted); }
+    .fact span:last-child { font-weight: 700; text-align: right; }
+
+    section { padding: 58px 0; }
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 26px;
+    }
+    .section-head h2 {
+      font-size: clamp(26px, 4vw, 36px);
+      letter-spacing: -0.8px;
+      margin: 0;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 520px;
+      font-size: 15px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--card);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 22px;
+    }
+    .about-card { padding: 28px; }
+    .about-card p { margin: 0 0 14px; color: #cbd5e1; }
+    .about-card p:last-child { margin-bottom: 0; }
+
+    .highlight-card {
+      padding: 24px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+    .highlight-card h3 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .highlight-card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .highlight-card li { margin-bottom: 8px; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .skill-card { padding: 22px; }
+    .skill-card h3 {
+      margin: 0 0 14px;
+      font-size: 15px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      font-size: 13px;
+      font-weight: 600;
+      color: #dbeafe;
+    }
+    .chip.accent { border-color: rgba(34, 211, 238, 0.35); background: rgba(34, 211, 238, 0.08); color: var(--accent); }
+    .chip.indigo { border-color: rgba(129, 140, 248, 0.35); background: rgba(129, 140, 248, 0.08); color: #c7d2fe; }
+    .chip.green { border-color: rgba(52, 211, 153, 0.35); background: rgba(52, 211, 153, 0.08); color: #bbf7d0; }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .project-card {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(34, 211, 238, 0.35);
+    }
+    .project-card h3 { margin: 0; font-size: 20px; }
+    .project-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: auto;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .project-links a { color: var(--accent); }
+    .project-links a:hover { color: var(--accent-3); }
+    .status {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(52, 211, 153, 0.12);
+      color: var(--accent-3);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      width: fit-content;
+    }
+
+    .roadmap {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .roadmap-item {
+      padding: 20px;
+      border-left: 3px solid var(--accent);
+    }
+    .roadmap-item:nth-child(2) { border-left-color: var(--accent-2); }
+    .roadmap-item:nth-child(3) { border-left-color: var(--accent-3); }
+    .roadmap-item:nth-child(4) { border-left-color: var(--accent); }
+    .roadmap-item:nth-child(5) { border-left-color: var(--accent-2); }
+    .roadmap-item:nth-child(6) { border-left-color: var(--accent-3); }
+    .roadmap-item .sem {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .roadmap-item h3 { margin: 6px 0 6px; font-size: 16px; }
+    .roadmap-item p { margin: 0; color: var(--muted); font-size: 13px; }
+
+    .contact-card {
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .contact-card h2 { margin: 0 0 8px; font-size: 30px; letter-spacing: -0.7px; }
+    .contact-card p { margin: 0; color: var(--muted); }
+    .contact-links { display: grid; gap: 12px; }
+    .contact-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 13px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      font-weight: 700;
+      font-size: 14px;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .contact-link:hover { border-color: rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.06); }
+    .contact-link span:last-child { color: var(--muted); font-weight: 500; font-size: 13px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0 34px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding-top: 54px; }
+      .about-grid, .contact-card { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .roadmap { grid-template-columns: repeat(2, 1fr); }
+      nav.links { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .wrap { width: min(var(--max), calc(100% - 28px)); }
+      .roadmap { grid-template-columns: 1fr; }
+      .section-head { flex-direction: column; align-items: start; }
+      .hero-actions .btn { width: 100%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Somendra Mishra home">
+        <span class="brand-mark">SM</span>
+        <span>
+          Somendra Mishra
+          <small>Developer Portfolio</small>
+        </span>
+      </a>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div>
+        <span class="eyebrow">CSE103 Capstone · 2026</span>
+        <h1>Hi, I’m <span class="gradient-text">Somendra Mishra</span>.</h1>
+        <p class="lead">
+          BCA (AI &amp; DS) student at <strong>K.R. Mangalam University</strong>, Gurugram —
+          building a strong foundation in Linux, Bash automation, Git/GitHub, REST APIs,
+          and data science.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/Somendra-Mishra/DeveloperPortfolio" target="_blank" rel="noopener">View DeveloperPortfolio</a>
+          <a class="btn btn-ghost" href="https://github.com/Somendra-Mishra" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/somendra-mishra-7b3799430" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="Profile summary">
+        <div class="avatar" aria-hidden="true">SM</div>
+        <h2>Somendra Mishra</h2>
+        <p class="meta">BCA (AI &amp; DS) · Section C<br>K.R. Mangalam University · Batch 2026–29</p>
+        <div class="fact-list">
+          <div class="fact"><span>Location</span><span>Gurugram, Haryana</span></div>
+          <div class="fact"><span>Track</span><span>Data Science &amp; AI/ML</span></div>
+          <div class="fact"><span>Focus</span><span>Linux · Bash · Git · APIs</span></div>
+          <div class="fact"><span>Status</span><span>Open to internships</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="wrap" id="about">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p>A beginner developer who learns by building, documenting, and testing real deliverables.</p>
+      </div>
+      <div class="about-grid">
+        <div class="card about-card">
+          <p>
+            I am a first-semester BCA (AI &amp; DS) student at K.R. Mangalam University.
+            My current work focuses on the developer fundamentals that make larger projects possible:
+            navigating Linux, writing Bash scripts, using Git and GitHub safely, and consuming REST APIs.
+          </p>
+          <p>
+            The <strong>DeveloperPortfolio</strong> capstone brings those skills together in one public
+            repository: system documentation, two tested automation scripts, API evidence, a one-page
+            resume, a semester-wise roadmap, and this GitHub Pages site.
+          </p>
+          <p>
+            Next, I am building toward the Data Science &amp; AI/ML specialisation — starting with
+            data structures, databases, SQL, and Python data analysis.
+          </p>
+        </div>
+        <div class="card highlight-card">
+          <h3>Quick highlights</h3>
+          <ul>
+            <li>Wrote and tested <code>sysinfo.sh</code> and <code>backup.sh</code>.</li>
+            <li>Fetched GitHub and JSONPlaceholder data with <code>curl</code> and <code>jq</code>.</li>
+            <li>Documented 21 lab artefacts and a complete capstone repository.</li>
+            <li>Built this responsive site with plain HTML and CSS.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="skills">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p>Tools and concepts I have used in labs and the capstone, plus what I am learning next.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip accent">Python (beginner)</span>
+            <span class="chip accent">Bash / Shell</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">SQL (learning)</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Tools</h3>
+          <div class="chips">
+            <span class="chip indigo">Git</span>
+            <span class="chip indigo">GitHub</span>
+            <span class="chip indigo">VS Code</span>
+            <span class="chip indigo">Git Bash</span>
+            <span class="chip indigo">curl</span>
+            <span class="chip indigo">jq</span>
+            <span class="chip indigo">Postman</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Foundations</h3>
+          <div class="chips">
+            <span class="chip green">Linux</span>
+            <span class="chip green">REST APIs</span>
+            <span class="chip green">JSON</span>
+            <span class="chip green">Markdown</span>
+            <span class="chip green">Version control</span>
+            <span class="chip green">Documentation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="projects">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Evidence-first projects, with source code and live links where available.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="card project-card">
+          <span class="status">Capstone</span>
+          <h3>DeveloperPortfolio</h3>
+          <p>
+            A four-part developer ecosystem portfolio: Linux system documentation, Bash automation,
+            Git/API interaction, and a professional career layer with resume, roadmap, and this site.
+          </p>
+          <div class="project-tags">
+            <span class="chip accent">Linux</span>
+            <span class="chip accent">Bash</span>
+            <span class="chip indigo">Git</span>
+            <span class="chip indigo">REST API</span>
+            <span class="chip green">GitHub Pages</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Somendra-Mishra/DeveloperPortfolio" target="_blank" rel="noopener">Source code →</a>
+            <a href="https://somendra-mishra.github.io/DeveloperPortfolio" target="_blank" rel="noopener">Live site →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="status">Lab work</span>
+          <h3>CSE103 Lab 3 — Git, Markdown &amp; APIs</h3>
+          <p>
+            Practical Git workflow, conventional commits, remote pushes, Markdown documentation,
+            and public API analysis with Python, Bash, curl, and jq.
+          </p>
+          <div class="project-tags">
+            <span class="chip indigo">Git</span>
+            <span class="chip indigo">GitHub</span>
+            <span class="chip accent">curl</span>
+            <span class="chip accent">jq</span>
+            <span class="chip">Python</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Somendra-Mishra/cse103-lab-LAB3" target="_blank" rel="noopener">View repository →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="status">Planned</span>
+          <h3>AI Timetable &amp; Attendance Advisor</h3>
+          <p>
+            A planned personal project that combines timetable data, attendance records, and simple
+            rules or predictive advice to warn about attendance shortfalls and suggest study slots.
+          </p>
+          <div class="project-tags">
+            <span class="chip accent">Python</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">SQL</span>
+            <span class="chip green">Machine learning</span>
+          </div>
+          <div class="project-links">
+            <a href="#roadmap">See roadmap →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <span class="status">In progress</span>
+          <h3>Learning in public</h3>
+          <p>
+            A growing record of lab work, practice problems, and small experiments kept in public
+            repositories so progress can be reviewed and verified.
+          </p>
+          <div class="project-tags">
+            <span class="chip">HackerRank</span>
+            <span class="chip">Documentation</span>
+            <span class="chip">Open source</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Somendra-Mishra?tab=repositories" target="_blank" rel="noopener">Browse repositories →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="roadmap">
+      <div class="section-head">
+        <h2>Learning Roadmap</h2>
+        <p>A semester-wise plan from first-semester fundamentals to a Data Science &amp; AI/ML specialisation.</p>
+      </div>
+      <div class="roadmap">
+        <div class="card roadmap-item">
+          <div class="sem">Semester 1 · Current</div>
+          <h3>Foundations</h3>
+          <p>Linux, Bash, Git/GitHub, REST APIs, Markdown, and this capstone.</p>
+        </div>
+        <div class="card roadmap-item">
+          <div class="sem">Semester 2</div>
+          <h3>Depth</h3>
+          <p>Data structures, algorithms, databases, SQL, and web basics. Google Data Analytics certificate.</p>
+        </div>
+        <div class="card roadmap-item">
+          <div class="sem">Semester 3</div>
+          <h3>Data science</h3>
+          <p>NumPy, Pandas, statistics, visualisation, and exploratory data analysis.</p>
+        </div>
+        <div class="card roadmap-item">
+          <div class="sem">Semester 4</div>
+          <h3>Machine learning</h3>
+          <p>Supervised and unsupervised learning, scikit-learn, evaluation, and model cards.</p>
+        </div>
+        <div class="card roadmap-item">
+          <div class="sem">Semester 5</div>
+          <h3>Specialisation</h3>
+          <p>Deep learning basics, deployment, dashboards, internship, and open-source work.</p>
+        </div>
+        <div class="card roadmap-item">
+          <div class="sem">Semester 6</div>
+          <h3>Capstone &amp; launch</h3>
+          <p>Final project, live demo, interview practice, and a placement-ready portfolio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="contact">
+      <div class="card contact-card">
+        <div>
+          <h2>Let’s connect</h2>
+          <p>Open to internships, collaborative projects, and feedback on the portfolio.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="https://github.com/Somendra-Mishra" target="_blank" rel="noopener">
+            <span>GitHub</span><span>@Somendra-Mishra</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/somendra-mishra-7b3799430" target="_blank" rel="noopener">
+            <span>LinkedIn</span><span>somendra-mishra</span>
+          </a>
+          <a class="contact-link" href="mailto:somendram683@gmail.com">
+            <span>Email</span><span>somendram683@gmail.com</span>
+          </a>
+          <a class="contact-link" href="https://github.com/Somendra-Mishra/DeveloperPortfolio" target="_blank" rel="noopener">
+            <span>Capstone</span><span>DeveloperPortfolio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Somendra Mishra · BCA (AI &amp; DS), K.R. Mangalam University</span>
+    <span>Built with plain HTML &amp; CSS for CSE103 Capstone</span>
+  </footer>
+</body>
+</html>
