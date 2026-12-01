@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>DeveloperPortfolio | Somendra Mishra</title>
+<meta name="author" content="Somendra Mishra">
+<style>
+@page { size: 960pt 600pt; margin: 22pt 30pt 34pt; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin:0; font-family: "Segoe UI", Calibri, Arial, sans-serif; color:#15202b; font-size:11pt; line-height:1.45; }
+a { color:#0e6e7d; text-decoration:none; }
+.page { width:100%; page-break-after: always; position: relative; padding: 0 0 16pt; }
+.page:last-child { page-break-after: auto; }
+h1,h2,h3 { margin:0; }
+
+/* cover */
+.cover { background:#0a1120; color:#eef2f8; margin:-22pt -30pt -34pt; padding:40pt 48pt; min-height: 540pt; page-break-after: always; }
+.cover .kicker { letter-spacing:3pt; text-transform:uppercase; font-size:10pt; color:#22d3ee; font-weight:700; }
+.cover h1 { font-size:52pt; line-height:1.02; margin:14pt 0 8pt; font-weight:800; }
+.cover h1 span { color:#22d3ee; }
+.cover .tag { font-size:15pt; color:#b7c3d6; max-width:620pt; }
+.cover .who { margin-top:30pt; font-size:13pt; }
+.cover .who b { font-size:16pt; }
+.cover .who span { color:#9fb0c8; }
+.cover .rule { width:120pt; height:4pt; background:linear-gradient(90deg,#22d3ee,#818cf8); margin:16pt 0; }
+.cover .report { margin-top:26pt; }
+.cover .report h3 { font-size:10pt; letter-spacing:2pt; text-transform:uppercase; color:#22d3ee; margin-bottom:8pt; }
+.cover .report ol { list-style:none; padding:0; margin:0; columns:2; column-gap:40pt; }
+.cover .report li { padding:6pt 0; border-top:1pt solid #24314a; font-size:12pt; break-inside:avoid; }
+.cover .report li a { color:#eef2f8; }
+.cover .report li .n { color:#22d3ee; font-weight:700; margin-right:10pt; }
+.cover .btn { display:inline-block; margin-top:24pt; background:#22d3ee; color:#04222b; font-weight:700; padding:9pt 16pt; border-radius:6pt; font-size:12pt; }
+
+/* section pages */
+.head { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1.4pt solid #15202b; padding-bottom:8pt; margin-bottom:14pt; }
+.head .label { font-size:9.5pt; letter-spacing:2pt; text-transform:uppercase; color:#0e6e7d; font-weight:700; }
+.head .lab { font-size:9.5pt; letter-spacing:2pt; text-transform:uppercase; color:#0e6e7d; font-weight:700; }
+h2.title { font-size:25pt; line-height:1.1; margin:0 0 12pt; }
+.grid { display:grid; gap:11pt; }
+.grid.c2 { grid-template-columns: 1fr 1fr; }
+.grid.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.card { border:1pt solid #d7dee8; border-radius:8pt; padding:9pt 11pt; page-break-inside:avoid; }
+.card h3 { font-size:12pt; margin-bottom:5pt; color:#0b3b45; }
+.stat { border:1pt solid #d7dee8; border-radius:8pt; padding:9pt; page-break-inside:avoid; }
+.stat .n { font-size:20pt; font-weight:800; color:#0e6e7d; line-height:1; }
+.stat .l { font-size:9pt; text-transform:uppercase; letter-spacing:1pt; color:#6b7a92; margin-top:5pt; }
+.muted { color:#4d5b6e; }
+.small { font-size:9.6pt; }
+.links { margin-top:12pt; font-size:10.5pt; }
+.links a { margin-right:16pt; }
+pre { font-family: Consolas, monospace; font-size:9.4pt; background:#f4f6fa; border-left:3pt solid #22a6bd; padding:9pt 11pt; white-space:pre-wrap; margin:8pt 0; }
+.fig { margin:0; }
+.fig img { width:100%; max-height:150pt; object-fit:contain; border:1pt solid #cfd7e3; border-radius:6pt; }
+.figcap { font-size:9pt; color:#5c6a80; margin-top:4pt; }
+.foot { position:absolute; left:0; right:0; bottom:0; display:flex; justify-content:space-between; font-size:8.6pt; color:#6b7a92; border-top:0.6pt solid #e2e8f0; padding-top:6pt; }
+
+/* appendix */
+.appx { }
+.appx .sec { font-size:9.5pt; letter-spacing:2pt; text-transform:uppercase; color:#0e6e7d; font-weight:700; }
+.appx .cap { font-size:10.5pt; color:#6b7a92; margin:3pt 0 8pt; }
+.appx .capno { position:absolute; right:0; top:0; font-size:9.5pt; letter-spacing:1.5pt; color:#6b7a92; font-weight:700; }
+.appx .shot { height: 300pt; display:flex; align-items:center; justify-content:center; }
+.appx .shot img { max-width:100%; max-height:100%; border:1pt solid #d7dee8; }
+.appx .src { font-size:9.4pt; color:#5c6a80; margin-top:6pt; }
+</style></head>
+<body>
+<section class="cover" id="top">
+  <div class="kicker">CSE103 / SEMESTER CAPSTONE</div>
+  <h1>Developer<br><span>Portfolio</span></h1>
+  <div class="tag">Linux, Bash automation and public APIs in one working GitHub repository.</div>
+  <div class="rule"></div>
+  <div class="who"><b>Somendra Mishra</b> · Roll 2601060088<br><span>BCA · Artificial Intelligence &amp; Data Science</span><br><span>K.R. Mangalam University / 2026–2029</span></div>
+  <div class="report" id="contents">
+    <h3>In this report</h3>
+    <ol>
+      <li><a href="#lab1"><span class="n">02</span>Linux workstation</a></li>
+      <li><a href="#lab2"><span class="n">03</span>Bash backup and recovery</a></li>
+      <li><a href="#lab3"><span class="n">04</span>Git and REST APIs</a></li>
+      <li><a href="#lab4"><span class="n">05</span>Professional portfolio</a></li>
+      <li><a href="#appendix"><span class="n">06</span>Screenshot appendix (100 images)</a></li>
+    </ol>
+  </div>
+  <a class="btn" href="https://github.com/Somendra-Mishra/DeveloperPortfolio">Open GitHub repository</a>
+</section>
+<section class="page" id="lab1">
+  <div class="head"><span class="label">DEVELOPERPORTFOLIO / LAB 01</span><span class="lab">Course outcome 1</span></div>
+  <h2 class="title">Inside the Linux workstation</h2>
+  
+  <div class="grid c3">
+    <div class="stat"><div class="n">6</div><div class="l">physical CPU cores</div></div>
+    <div class="stat"><div class="n">14.8 GB</div><div class="l">installed RAM</div></div>
+    <div class="stat"><div class="n">477 GB</div><div class="l">NVMe SSD</div></div>
+  </div>
+  <div class="grid c2" style="margin-top:14pt;">
+    <div class="card">
+      <h3>System snapshot</h3>
+      <p class="muted">AMD Ryzen 5 7535U with Radeon Graphics · 12 logical processors · x86_64</p>
+      <p class="muted">Microsoft Windows 11 Home Single Language (Git Bash / MINGW64)</p>
+      <p class="muted">Kernel 10.0.26300 · available memory at capture ~6.2 GB</p>
+      <p class="small muted">Git Bash lacks <code>lscpu</code>, <code>free</code>, <code>lsblk</code>; documented shims in <code>Linux/compat/</code> read the same values via Windows CIM. Not fabricated.</p>
+    </div>
+    <div class="card">
+      <h3>Reading binary</h3>
+      <p>75 ÷ 2 repeatedly gives remainders 1, 1, 0, 1, 0, 0, 1. Read in reverse.</p>
+      <p><b>75 in decimal = 1001011 in binary</b> (64+8+2+1)</p>
+      <p><b>110101 in binary = 32 + 16 + 4 + 1 = 53</b></p>
+    </div>
+  </div>
+  <div class="grid c2" style="margin-top:14pt;">
+    <figure class="fig"><img src="../Screenshots/lab1_q1.4_p7_img01.png" alt="Lab 1 terminal"><figcaption class="figcap">Lab 1 terminal session.</figcaption></figure>
+    <figure class="fig"><img src="../Screenshots/lab1_q1.4_p3_img01.png" alt="Lab 1 directory listing"><figcaption class="figcap">Directory listing and inspection.</figcaption></figure>
+  </div>
+  <div class="links"><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/blob/main/Linux/commands_output.txt">Open Linux command output</a><a href="#appendix">Jump to Linux screenshots</a><a href="#contents">Contents</a></div>
+  <div class="foot"><span>Somendra Mishra</span><span><a href="#contents">Contents</a></span></div>
+</section>
+<section class="page" id="lab2">
+  <div class="head"><span class="label">DEVELOPERPORTFOLIO / LAB 02</span><span class="lab">Course outcome 2</span></div>
+  <h2 class="title">Back up a folder and prove it restores</h2>
+  
+  <div class="grid c3">
+    <div class="card"><h3>Validate</h3><p class="muted">Exactly one argument; it must be an existing directory, else exit 1.</p></div>
+    <div class="card"><h3>Archive</h3><p class="muted">Create timestamped <code>tar.gz</code> in <code>~/DeveloperPortfolio_Backups</code>.</p></div>
+    <div class="card"><h3>Verify</h3><p class="muted">Restore and compare. Below, <code>cmp</code> confirmed the restored README matches.</p></div>
+  </div>
+  <h3 style="margin:12pt 0 4pt;">Terminal evidence</h3>
+  <pre>$ ./ShellScripts/backup.sh /tmp/restore_test/source
+Backup created successfully: ~/DeveloperPortfolio_Backups/backup_2026-12-01_20-39-08.tar.gz (1.0K)
+$ tar -xzf &quot;$ARC&quot; -C restored
+$ cmp source/README.md restored/source/README.md
+RESTORE-CHECK: restored README.md matches original</pre>
+  <div class="grid c2">
+    <figure class="fig"><img src="../Screenshots/backup_demo.png" alt="backup.sh success"><figcaption class="figcap">Live capture: successful backup.</figcaption></figure>
+    <figure class="fig"><img src="../Screenshots/lab2_q2.5_p1_img01.png" alt="Lab 2 backup"><figcaption class="figcap">Lab 2 backup lab screenshot.</figcaption></figure>
+  </div>
+  <div class="links"><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/blob/main/ShellScripts/backup.sh">View Bash scripts and saved output</a><a href="#appendix">Open original backup capture</a><a href="#contents">Contents</a></div>
+  <div class="foot"><span>Somendra Mishra</span><span><a href="#contents">Contents</a></span></div>
+</section>
+<section class="page" id="lab3">
+  <div class="head"><span class="label">DEVELOPERPORTFOLIO / LAB 03</span><span class="lab">Course outcome 3</span></div>
+  <h2 class="title">Read a JSON response with jq</h2>
+  
+  <div class="grid c2">
+    <div class="card">
+      <h3>One post, three views</h3>
+      <p class="muted"><code>curl</code> retrieves a post. <code>jq</code> formats it; <code>keys</code> lists fields. Saved posts array has <b>100</b> objects.</p>
+      <p class="muted">HTTP <b>200</b> success · HTTP <b>404</b> missing.</p>
+      <p class="muted">GitHub REST: <code>api.github.com/users/Somendra-Mishra</code> → 200.</p>
+      <p class="muted">Python standard-library analysis reproduces the same numbers as <code>jq</code>.</p>
+    </div>
+    <figure class="fig"><img src="../Screenshots/lab3_q3.5_p2_img01.jpeg" alt="API with curl and jq"><figcaption class="figcap">Querying a public API with curl and jq.</figcaption></figure>
+  </div>
+  <div class="grid c2" style="margin-top:14pt;">
+    <figure class="fig"><img src="../Screenshots/lab3_q3.3_p5_img02.jpeg" alt="Push to GitHub"><figcaption class="figcap">Pushing to GitHub.</figcaption></figure>
+    <figure class="fig"><img src="../Screenshots/github_profile.png" alt="GitHub profile"><figcaption class="figcap">Public GitHub profile.</figcaption></figure>
+  </div>
+  <div class="links"><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/API">View saved data and Python summary</a><a href="#appendix">Jump to API screenshots</a><a href="#contents">Contents</a></div>
+  <div class="foot"><span>Somendra Mishra</span><span><a href="#contents">Contents</a></span></div>
+</section>
+<section class="page" id="lab4">
+  <div class="head"><span class="label">DEVELOPERPORTFOLIO / LAB 04</span><span class="lab">Course outcome 4</span></div>
+  <h2 class="title">From semester work to a public portfolio</h2>
+  
+  <div class="grid c2">
+    <div class="card">
+      <h3>Learning roadmap</h3>
+      <p class="muted"><b>Semester 1</b> Document the workstation, automate backups, demonstrate restore.</p>
+      <p class="muted"><b>Semester 2</b> Data structures, databases, SQL, web; Google Data Analytics certificate.</p>
+      <p class="muted"><b>Semester 3 onward</b> Data science → ML → deep learning → deployed capstone.</p>
+    </div>
+    <div class="card">
+      <h3>Published work</h3>
+      <p class="muted">Portfolio website (GitHub Pages)</p>
+      <p class="muted">One-page technical résumé (<code>Portfolio/resume.pdf</code>)</p>
+      <p class="muted">GitHub profile README</p>
+      <p class="muted">Semester roadmap (<code>Portfolio/learning_roadmap.md</code>)</p>
+    </div>
+  </div>
+  <div class="grid c2" style="margin-top:14pt;">
+    <figure class="fig"><img src="../Screenshots/github_pages_live.png" alt="GitHub Pages live site"><figcaption class="figcap">Live site on GitHub Pages.</figcaption></figure>
+    <figure class="fig"><img src="../Screenshots/linkedin_profile.png" alt="LinkedIn profile"><figcaption class="figcap">LinkedIn profile evidence.</figcaption></figure>
+  </div>
+  <div class="links"><a href="https://somendra-mishra.github.io/DeveloperPortfolio">Portfolio website</a><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/blob/main/Portfolio/resume.pdf">One-page résumé</a><a href="#appendix">Jump to profile screenshots</a><a href="#contents">Contents</a></div>
+  <div class="foot"><span>Somendra Mishra</span><span><a href="#contents">Contents</a></span></div>
+</section>
+<section class="page appx" id="appendix">
+  <div class="capno">CAPTURE 01 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p1_img01.png" alt="Screenshot from Lab1 Q1.4, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 02 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p1_img02.png" alt="Screenshot from Lab1 Q1.4, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 03 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p2_img01.png" alt="Screenshot from Lab1 Q1.4, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 04 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p3_img01.png" alt="Screenshot from Lab1 Q1.4, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 05 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p4_img01.png" alt="Screenshot from Lab1 Q1.4, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 06 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p5_img01.png" alt="Screenshot from Lab1 Q1.4, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 07 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p6_img01.png" alt="Screenshot from Lab1 Q1.4, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 08 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p7_img01.png" alt="Screenshot from Lab1 Q1.4, page 7"></div>
+  <div class="src">Source PDF page 7 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 09 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p8_img01.png" alt="Screenshot from Lab1 Q1.4, page 8"></div>
+  <div class="src">Source PDF page 8 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 10 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p8_img02.png" alt="Screenshot from Lab1 Q1.4, page 8"></div>
+  <div class="src">Source PDF page 8 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 11 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p10_img01.png" alt="Screenshot from Lab1 Q1.4, page 10"></div>
+  <div class="src">Source PDF page 10 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 12 / 100</div>
+  <div class="sec">LINUX</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab1_q1.4_p11_img01.png" alt="Screenshot from Lab1 Q1.4, page 11"></div>
+  <div class="src">Source PDF page 11 · Lab1_Q1.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 13 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.1_p1_img01.png" alt="Screenshot from Lab2 Q2.1, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 14 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.1_p2_img01.png" alt="Screenshot from Lab2 Q2.1, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab2_Q2.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 15 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.1_p3_img01.png" alt="Screenshot from Lab2 Q2.1, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab2_Q2.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 16 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.1_p4_img01.png" alt="Screenshot from Lab2 Q2.1, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab2_Q2.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 17 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.1_p5_img01.png" alt="Screenshot from Lab2 Q2.1, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab2_Q2.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 18 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.2_p1_img01.png" alt="Screenshot from Lab2 Q2.2, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 19 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.2_p1_img02.png" alt="Screenshot from Lab2 Q2.2, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 20 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.2_p1_img03.png" alt="Screenshot from Lab2 Q2.2, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 21 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.2_p1_img04.png" alt="Screenshot from Lab2 Q2.2, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 22 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.2_p1_img05.png" alt="Screenshot from Lab2 Q2.2, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 23 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img01.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 24 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img02.jpeg" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 25 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img03.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 26 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img04.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 27 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img05.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 28 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img06.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 29 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img07.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 30 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.3_p1_img08.png" alt="Screenshot from Lab2 Q2.3, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 31 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.4_p1_img01.png" alt="Screenshot from Lab2 Q2.4, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 32 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.4_p1_img02.png" alt="Screenshot from Lab2 Q2.4, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 33 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.4_p1_img03.png" alt="Screenshot from Lab2 Q2.4, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 34 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.4_p1_img04.png" alt="Screenshot from Lab2 Q2.4, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 35 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.5_p1_img01.png" alt="Screenshot from Lab2 Q2.5, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 36 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.5_p1_img02.png" alt="Screenshot from Lab2 Q2.5, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 37 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.5_p1_img03.jpeg" alt="Screenshot from Lab2 Q2.5, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 38 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.6_p1_img01.jpeg" alt="Screenshot from Lab2 Q2.6, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 39 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.6_p1_img02.jpeg" alt="Screenshot from Lab2 Q2.6, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 40 / 100</div>
+  <div class="sec">SHELL SCRIPTS</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab2_q2.6_p1_img03.jpeg" alt="Screenshot from Lab2 Q2.6, page 1"></div>
+  <div class="src">Source PDF page 1 · Lab2_Q2.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 41 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.1_p2_img01.jpeg" alt="Screenshot from Lab3 Q3.1, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab3_Q3.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 42 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.1_p3_img01.jpeg" alt="Screenshot from Lab3 Q3.1, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 43 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.1_p4_img01.jpeg" alt="Screenshot from Lab3 Q3.1, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 44 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.1_p4_img02.jpeg" alt="Screenshot from Lab3 Q3.1, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 45 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.1_p5_img01.jpeg" alt="Screenshot from Lab3 Q3.1, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 46 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.1_p6_img01.jpeg" alt="Screenshot from Lab3 Q3.1, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab3_Q3.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 47 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.2_p2_img01.jpeg" alt="Screenshot from Lab3 Q3.2, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab3_Q3.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 48 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.2_p3_img01.jpeg" alt="Screenshot from Lab3 Q3.2, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 49 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.2_p4_img01.jpeg" alt="Screenshot from Lab3 Q3.2, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 50 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.2_p5_img01.jpeg" alt="Screenshot from Lab3 Q3.2, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 51 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.2_p5_img02.jpeg" alt="Screenshot from Lab3 Q3.2, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 52 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.2_p7_img01.jpeg" alt="Screenshot from Lab3 Q3.2, page 7"></div>
+  <div class="src">Source PDF page 7 · Lab3_Q3.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 53 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p2_img01.jpeg" alt="Screenshot from Lab3 Q3.3, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 54 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p3_img01.jpeg" alt="Screenshot from Lab3 Q3.3, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 55 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p3_img02.jpeg" alt="Screenshot from Lab3 Q3.3, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 56 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p4_img01.jpeg" alt="Screenshot from Lab3 Q3.3, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 57 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p5_img01.jpeg" alt="Screenshot from Lab3 Q3.3, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 58 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p5_img02.jpeg" alt="Screenshot from Lab3 Q3.3, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 59 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p6_img01.jpeg" alt="Screenshot from Lab3 Q3.3, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 60 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.3_p7_img01.jpeg" alt="Screenshot from Lab3 Q3.3, page 7"></div>
+  <div class="src">Source PDF page 7 · Lab3_Q3.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 61 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.4_p3_img01.jpeg" alt="Screenshot from Lab3 Q3.4, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 62 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.4_p4_img01.jpeg" alt="Screenshot from Lab3 Q3.4, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 63 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.4_p5_img01.jpeg" alt="Screenshot from Lab3 Q3.4, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 64 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.4_p6_img01.jpeg" alt="Screenshot from Lab3 Q3.4, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab3_Q3.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 65 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.4_p7_img01.jpeg" alt="Screenshot from Lab3 Q3.4, page 7"></div>
+  <div class="src">Source PDF page 7 · Lab3_Q3.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 66 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p2_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 67 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p3_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 68 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p4_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 69 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p5_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 70 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p6_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 71 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p7_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 7"></div>
+  <div class="src">Source PDF page 7 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 72 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.5_p8_img01.jpeg" alt="Screenshot from Lab3 Q3.5, page 8"></div>
+  <div class="src">Source PDF page 8 · Lab3_Q3.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 73 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p2_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 74 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p3_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 75 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p4_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 76 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p5_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 77 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p6_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 78 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p7_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 7"></div>
+  <div class="src">Source PDF page 7 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 79 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p8_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 8"></div>
+  <div class="src">Source PDF page 8 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 80 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p9_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 9"></div>
+  <div class="src">Source PDF page 9 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 81 / 100</div>
+  <div class="sec">API</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab3_q3.6_p10_img01.jpeg" alt="Screenshot from Lab3 Q3.6, page 10"></div>
+  <div class="src">Source PDF page 10 · Lab3_Q3.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 82 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.1_p2_img01.jpeg" alt="Screenshot from Lab4 Q4.1, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab4_Q4.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 83 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.1_p3_img01.jpeg" alt="Screenshot from Lab4 Q4.1, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab4_Q4.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 84 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.1_p4_img01.jpeg" alt="Screenshot from Lab4 Q4.1, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab4_Q4.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 85 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.1_p4_img02.jpeg" alt="Screenshot from Lab4 Q4.1, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab4_Q4.1.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 86 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.2_p2_img01.jpeg" alt="Screenshot from Lab4 Q4.2, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab4_Q4.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 87 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.2_p3_img01.jpeg" alt="Screenshot from Lab4 Q4.2, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab4_Q4.2.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 88 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.3_p2_img01.jpeg" alt="Screenshot from Lab4 Q4.3, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab4_Q4.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 89 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.3_p3_img01.jpeg" alt="Screenshot from Lab4 Q4.3, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab4_Q4.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 90 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.3_p3_img02.jpeg" alt="Screenshot from Lab4 Q4.3, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab4_Q4.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 91 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.3_p4_img01.jpeg" alt="Screenshot from Lab4 Q4.3, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab4_Q4.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 92 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.3_p5_img01.jpeg" alt="Screenshot from Lab4 Q4.3, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab4_Q4.3.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 93 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.4_p2_img01.jpeg" alt="Screenshot from Lab4 Q4.4, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab4_Q4.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 94 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.4_p3_img01.jpeg" alt="Screenshot from Lab4 Q4.4, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab4_Q4.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 95 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.4_p4_img01.jpeg" alt="Screenshot from Lab4 Q4.4, page 4"></div>
+  <div class="src">Source PDF page 4 · Lab4_Q4.4.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 96 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.5_p2_img01.jpeg" alt="Screenshot from Lab4 Q4.5, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab4_Q4.5.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 97 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.6_p2_img01.jpeg" alt="Screenshot from Lab4 Q4.6, page 2"></div>
+  <div class="src">Source PDF page 2 · Lab4_Q4.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 98 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.6_p3_img01.jpeg" alt="Screenshot from Lab4 Q4.6, page 3"></div>
+  <div class="src">Source PDF page 3 · Lab4_Q4.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 99 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.6_p5_img01.jpeg" alt="Screenshot from Lab4 Q4.6, page 5"></div>
+  <div class="src">Source PDF page 5 · Lab4_Q4.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section>
+
+<section class="page appx">
+  <div class="capno">CAPTURE 100 / 100</div>
+  <div class="sec">PORTFOLIO</div>
+  <div class="cap">Screenshot appendix</div>
+  <div class="shot"><img src="../Screenshots/lab4_q4.6_p6_img01.jpeg" alt="Screenshot from Lab4 Q4.6, page 6"></div>
+  <div class="src">Source PDF page 6 · Lab4_Q4.6.pdf</div>
+  <div class="foot"><span><a href="#contents">Contents</a></span><span><a href="https://github.com/Somendra-Mishra/DeveloperPortfolio/tree/main/Screenshots">Gallery on GitHub</a></span></div>
+</section></body></html>
