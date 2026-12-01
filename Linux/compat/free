@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Author: Somendra Mishra | 2601060088
+# Git Bash compatibility shim for free -h.
+# Git Bash does not ship free, so this wrapper reads Windows memory counters via PowerShell.
+powershell.exe -NoProfile -Command "\$o = Get-CimInstance Win32_OperatingSystem; \$total = [math]::Round(\$o.TotalVisibleMemorySize / 1MB, 1); \$free = [math]::Round(\$o.FreePhysicalMemory / 1MB, 1); \$used = [math]::Round(\$total - \$free, 1); '              total        used        free'; ('Mem:      {0,10} GB {1,10} GB {2,10} GB' -f \$total, \$used, \$free)"

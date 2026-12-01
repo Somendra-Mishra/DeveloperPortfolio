@@ -1,0 +1,119 @@
+=== date ===
+Tue, Dec  1, 2026  6:45:28 PM
+
+=== ls -la ~ ===
+total 30768
+drwxr-xr-x 1 somen 197609        0 Dec  1 18:42 .
+drwxr-xr-x 1 somen 197609        0 Oct 21  2025 ..
+drwxr-xr-x 1 somen 197609        0 Nov 18 19:53 .antigravity-ide
+drwxr-xr-x 1 somen 197609        0 Nov 11 13:24 .cache
+drwxr-xr-x 1 somen 197609        0 Sep  1 14:23 .claude
+-rw-r--r-- 1 somen 197609      389 Sep  1 14:23 .claude.json
+drwxr-xr-x 1 somen 197609        0 Nov 11 13:24 .config
+drwxr-xr-x 1 somen 197609        0 Nov 18 15:02 .copilot
+drwxr-xr-x 1 somen 197609        0 Nov 18 20:52 .gemini
+-rw-r--r-- 1 somen 197609      136 Nov 11 14:43 .gitconfig
+-rw-r--r-- 1 somen 197609       76 Nov 24 17:59 .git-credentials
+drwxr-xr-x 1 somen 197609        0 Sep  5 09:55 .ipython
+drwxr-xr-x 1 somen 197609        0 Sep  5 09:55 .jupyter
+drwxr-xr-x 1 somen 197609        0 Nov 11 13:24 .local
+drwxr-xr-x 1 somen 197609        0 Dec  1 18:41 .opencode
+drwxr-xr-x 1 somen 197609        0 Nov  6 20:31 .VirtualBox
+drwxr-xr-x 1 somen 197609        0 Nov 19 07:16 .vscode
+drwxr-xr-x 1 somen 197609        0 Aug 20 07:04 .vscode-shared
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 AppData
+lrwxrwxrwx 1 somen 197609       30 Jun  5  2025 Application Data -> /c/Users/somen/AppData/Roaming
+-rw-r--r-- 1 somen 197609     1137 Nov 16 19:25 change.to meanu.icons.from.meanu.html
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 Contacts
+lrwxrwxrwx 1 somen 197609       58 Jun  5  2025 Cookies -> /c/Users/somen/AppData/Local/Microsoft/Windows/INetCookies
+drwxr-xr-x 1 somen 197609        0 Nov 11 14:31 cse103_lab
+drwxr-xr-x 1 somen 197609        0 Nov 11 16:26 cse103_workspace
+-rw-r--r-- 1 somen 197609        0 Nov 24 14:12 cspotfolio.html
+drwxr-xr-x 1 somen 197609        0 Nov 24 17:32 developer-portfolio
+drwxr-xr-x 1 somen 197609        0 Dec  1 18:42 DeveloperPortfolio
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 Documents
+drwxr-xr-x 1 somen 197609        0 Dec  1 14:53 Downloads
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 Favorites
+-rw-r--r-- 1 somen 197609     1048 Nov 16 11:24 gird.html
+drwxr-xr-x 1 somen 197609        0 Nov 30 11:21 javascript
+drwxr-xr-x 1 somen 197609        0 Nov 24 15:10 lab4_workspace
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 Links
+lrwxrwxrwx 1 somen 197609       28 Jun  5  2025 Local Settings -> /c/Users/somen/AppData/Local
+drwxr-xr-x 1 somen 197609        0 Aug 29 11:45 Music
+lrwxrwxrwx 1 somen 197609       24 Jun  5  2025 My Documents -> /c/Users/somen/Documents
+lrwxrwxrwx 1 somen 197609       66 Jun  5  2025 NetHood -> /c/Users/somen/AppData/Roaming/Microsoft/Windows/Network Shortcuts
+-rw-r--r-- 1 somen 197609 18350080 Nov 30 10:07 NTUSER.DAT
+-rw-r--r-- 1 somen 197609  4119552 Jun  5  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 somen 197609  4105216 Jun  5  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 somen 197609  1118208 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.0.regtrans-ms
+-rw-r--r-- 1 somen 197609    12288 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.0.regtrans-ms.cnpf
+-rw-r--r-- 1 somen 197609  1118208 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.1.regtrans-ms
+-rw-r--r-- 1 somen 197609     4096 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.1.regtrans-ms.cnpf
+-rw-r--r-- 1 somen 197609  1118208 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.2.regtrans-ms
+-rw-r--r-- 1 somen 197609     4096 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.2.regtrans-ms.cnpf
+-rw-r--r-- 1 somen 197609    73728 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.blf
+-rw-r--r-- 1 somen 197609    45056 Dec  1 18:44 NTUSER.DAT{cfd9eea4-20df-11f0-9fda-24b2b94e67b6}.TxR.blf.cnpf
+-rw-r--r-- 1 somen 197609    73728 Oct  4 19:30 NTUSER.DAT{cfd9eea5-20df-11f0-9fda-24b2b94e67b6}.TM.blf
+-rw-r--r-- 1 somen 197609     4096 Nov 30 09:58 NTUSER.DAT{cfd9eea5-20df-11f0-9fda-24b2b94e67b6}.TM.blf.cnpf
+-rw-r--r-- 1 somen 197609   561152 Oct  4 19:30 NTUSER.DAT{cfd9eea5-20df-11f0-9fda-24b2b94e67b6}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 somen 197609     4096 Nov 30 09:58 NTUSER.DAT{cfd9eea5-20df-11f0-9fda-24b2b94e67b6}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 somen 197609   561152 Oct  4 19:30 NTUSER.DAT{cfd9eea5-20df-11f0-9fda-24b2b94e67b6}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 somen 197609     4096 Nov 30 09:58 NTUSER.DAT{cfd9eea5-20df-11f0-9fda-24b2b94e67b6}.TMContainer00000000000000000002.regtrans-ms.cnpf
+-rw-r--r-- 1 somen 197609       20 Jun  5  2025 ntuser.ini
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 OneDrive
+drwxr-xr-x 1 somen 197609        0 Nov 11 15:27 Postman
+lrwxrwxrwx 1 somen 197609       66 Jun  5  2025 PrintHood -> /c/Users/somen/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
+lrwxrwxrwx 1 somen 197609       55 Jun  5  2025 Recent -> /c/Users/somen/AppData/Roaming/Microsoft/Windows/Recent
+drwxr-xr-x 1 somen 197609        0 Nov  4 15:12 Saved Games
+drwxr-xr-x 1 somen 197609        0 Jun  5  2025 Searches
+lrwxrwxrwx 1 somen 197609       55 Jun  5  2025 SendTo -> /c/Users/somen/AppData/Roaming/Microsoft/Windows/SendTo
+lrwxrwxrwx 1 somen 197609       59 Jun  5  2025 Start Menu -> /c/Users/somen/AppData/Roaming/Microsoft/Windows/Start Menu
+lrwxrwxrwx 1 somen 197609       58 Jun  5  2025 Templates -> /c/Users/somen/AppData/Roaming/Microsoft/Windows/Templates
+-rw-r--r-- 1 somen 197609    56032 Nov 16 11:09 test.project.html
+drwxr-xr-x 1 somen 197609        0 Jun  6  2025 Videos
+drwxr-xr-x 1 somen 197609        0 Oct 31 20:27 VirtualBox VMs
+
+=== ps aux | head -10 (Git Bash process view) ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      360       1     360      15632  ?         197609 18:45:28 /usr/bin/bash
+      374     360     360       7760  ?         197609 18:45:28 /usr/bin/bash
+      373     360     360      17500  ?         197609 18:45:28 /usr/bin/ps
+
+=== Running processes (Windows fallback: first 10) ===
+
+   Id ProcessName           CPU      WorkingSet
+   -- -----------           ---      ----------
+ 6060 AggregatorHost                   13287424
+ 3412 amdfendrsr                       10506240
+ 5304 AmdPpkgSvc                        8855552
+ 5096 AppActions            0.921875   41971712
+13456 ApplicationFrameHost  0.46875    44904448
+27316 AppProvisioningPlugin            41201664
+ 3608 atieclxx                         21528576
+ 3404 atiesrxx                          9371648
+28200 audiodg               0.578125   27070464
+ 5800 backgroundTaskHost    0.1875     20590592
+
+
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  202G  171G   31G  85% /
+D:                    274G  115G  160G  42% /d
+
+=== free -h ===
+              total        used        free
+Mem:            14.8 GB        8.7 GB        6.1 GB
+
+=== uname -a ===
+MINGW64_NT-10.0-26300 Batman 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
+
+=== lscpu ===
+Model name: AMD Ryzen 5 7535U with Radeon Graphics
+CPU(s): 12
+Core(s) per socket: 6
+Architecture: x86_64
+
+=== lsblk ===
+NAME                         TYPE   SIZE
+KBG6AZNT512G LA KIOXIA       SSD      477G

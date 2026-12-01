@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Author: Somendra Mishra | 2601060088
+# Git Bash compatibility shim for lscpu.
+# Git Bash does not ship lscpu, so this wrapper queries Windows CIM via PowerShell.
+powershell.exe -NoProfile -Command "Get-CimInstance Win32_Processor | ForEach-Object { \$arch = switch (\$_.Architecture) { 0 { 'x86' } 9 { 'x86_64' } 12 { 'ARM64' } default { 'Unknown' } }; 'Model name: ' + \$_.Name.Trim(); 'CPU(s): ' + \$_.NumberOfLogicalProcessors; 'Core(s) per socket: ' + \$_.NumberOfCores; 'Architecture: ' + \$arch }"

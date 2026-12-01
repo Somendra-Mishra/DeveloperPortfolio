@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Author: Somendra Mishra | 2601060088
+# Git Bash compatibility shim for lsblk.
+# Git Bash does not ship lsblk, so this wrapper reads Windows disk information via PowerShell.
+powershell.exe -NoProfile -Command "'NAME                         TYPE   SIZE'; Get-PhysicalDisk | ForEach-Object { '{0,-28} {1,-6} {2,5}G' -f \$_.FriendlyName, \$_.MediaType, [math]::Round(\$_.Size / 1GB, 0) }"
